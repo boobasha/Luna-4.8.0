@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_KJCAHEMEFIA.proto";
+import "Unresolved48_NKPBIFNHEPB.proto";
+message Unresolved48_PGGLHMDKPMI {
+	uint32 field_3 = 3;
+	Unresolved48_BNLPFBMPCMG field_4 = 4;
+	uint32 entity_id = 6;
+	Unresolved48_BNLPFBMPCMG field_7 = 7;
+	Unresolved48_NKPBIFNHEPB field_8 = 8;
+	int32 retcode = 9;
+	Unresolved48_KJCAHEMEFIA field_10 = 10;
+	uint32 field_12 = 12;
+}

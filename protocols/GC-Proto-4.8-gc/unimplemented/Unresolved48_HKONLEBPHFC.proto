@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AOLOLDMIBAA.proto";
+import "Unresolved48_IEGABGILLFG.proto";
+import "Unresolved48_LLHADMMCGGB.proto";
+message Unresolved48_HKONLEBPHFC {
+	oneof choice_1 {
+		Unresolved48_AOLOLDMIBAA music_record = 13;
+	}
+	oneof choice_2 {
+		Unresolved48_LLHADMMCGGB music_brief_info = 1537;
+	}
+	uint32 field_8 = 8;
+	Unresolved48_IEGABGILLFG field_11 = 11;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PAAIIMNJIPE.proto";
+message Unresolved48_NDMDBCBFINA {
+	uint32 field_7 = 7;
+	fixed64 field_11 = 11;
+	fixed64 field_14 = 14;
+	Unresolved48_PAAIIMNJIPE field_15 = 15;
+}

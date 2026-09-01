@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CLECCLKGHMG.proto";
+message Unresolved48_PDMBKOMBPPF {
+	uint64 avatar_guid = 3;
+	Unresolved48_CLECCLKGHMG field_12 = 12;
+}

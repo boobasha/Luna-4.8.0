@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_DMHNJJEHMCK {
+	uint32 field_5 = 5;
+	uint32 field_7 = 7;
+	NHJNBCNBCBG field_8 = 8;
+	uint32 field_12 = 12;
+	uint32 field_15 = 15;
+	enum NHJNBCNBCBG {
+		NHJNBCNBCBG_INVALID = 0;
+		NHJNBCNBCBG_UNFINISHED = 1;
+		NHJNBCNBCBG_FINISHED = 2;
+		NHJNBCNBCBG_REWARD_TAKEN = 3;
+	}
+}

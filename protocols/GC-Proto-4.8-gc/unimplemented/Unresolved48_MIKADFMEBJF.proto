@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DFCDKNLGKDD.proto";
+import "Unresolved48_IAFDBCADPPP.proto";
+import "Unresolved48_IDPGKJEGJHA.proto";
+message Unresolved48_MIKADFMEBJF {
+	repeated Unresolved48_IDPGKJEGJHA field_1 = 1;
+	map<uint32, uint32> field_3 = 3;
+	repeated Unresolved48_DFCDKNLGKDD field_4 = 4;
+	OBJGKJHNHLN field_5 = 5;
+	uint32 field_6 = 6;
+	repeated uint32 field_7 = 7;
+	repeated Unresolved48_IAFDBCADPPP field_8 = 8;
+	uint32 field_10 = 10;
+	repeated uint32 field_12 = 12;
+	uint32 field_13 = 13;
+	repeated uint32 field_15 = 15;
+	enum OBJGKJHNHLN {
+		OBJGKJHNHLN_CLOSE = 0;
+		OBJGKJHNHLN_COND_NOT_MEET = 1;
+		OBJGKJHNHLN_COND_MEET = 2;
+		OBJGKJHNHLN_ACCEPT = 3;
+	}
+}

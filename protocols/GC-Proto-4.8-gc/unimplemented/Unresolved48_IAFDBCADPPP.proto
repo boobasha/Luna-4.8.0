@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_IAFDBCADPPP {
+	uint32 field_5 = 5;
+	CIDKJDALOEM field_7 = 7;
+	enum CIDKJDALOEM {
+		CIDKJDALOEM_UNLOCK = 0;
+		CIDKJDALOEM_LOCK = 1;
+		CIDKJDALOEM_TAKEN = 2;
+	}
+}

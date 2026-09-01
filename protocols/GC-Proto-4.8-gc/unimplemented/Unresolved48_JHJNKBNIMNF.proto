@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EJMKNHDPOLE.proto";
+message Unresolved48_JHJNKBNIMNF {
+	repeated Unresolved48_EJMKNHDPOLE field_5 = 5;
+	bool field_14 = 14;
+	uint32 entity_id = 15;
+}

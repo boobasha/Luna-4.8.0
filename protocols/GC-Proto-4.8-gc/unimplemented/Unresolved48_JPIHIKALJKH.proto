@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ECIBGCKPCBP.proto";
+message Unresolved48_JPIHIKALJKH {
+	repeated uint32 field_6 = 6;
+	uint32 field_7 = 7;
+	repeated Unresolved48_ECIBGCKPCBP field_13 = 13;
+}

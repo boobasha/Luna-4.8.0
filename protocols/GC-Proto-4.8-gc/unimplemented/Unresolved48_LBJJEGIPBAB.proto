@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HDCPNFFPNHH.proto";
+message Unresolved48_LBJJEGIPBAB {
+	repeated Unresolved48_HDCPNFFPNHH field_3 = 3;
+	uint32 scene_id = 12;
+}

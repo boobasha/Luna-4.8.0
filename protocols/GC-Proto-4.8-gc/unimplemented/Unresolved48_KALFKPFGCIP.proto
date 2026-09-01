@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KFGAAEBOAGE.proto";
+message Unresolved48_KALFKPFGCIP {
+	uint32 field_10 = 10;
+	repeated Unresolved48_KFGAAEBOAGE field_11 = 11;
+	int32 retcode = 12;
+}

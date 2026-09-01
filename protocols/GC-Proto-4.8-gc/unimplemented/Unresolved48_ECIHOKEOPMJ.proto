@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AEEFNDEALAO.proto";
+import "Unresolved48_DFDOLMDCCMM.proto";
+import "Unresolved48_EEOFDNNLDOK.proto";
+import "Unresolved48_GEMGJHAGLMH.proto";
+import "Unresolved48_LIIBENDPBIH.proto";
+import "Unresolved48_MNCGAPFHICM.proto";
+import "Unresolved48_OOEIEAIJDBN.proto";
+message Unresolved48_ECIHOKEOPMJ {
+	oneof choice_1 {
+		Unresolved48_MNCGAPFHICM pve_infinite_activity_settle = 1567;
+		Unresolved48_OOEIEAIJDBN pve_activity_settle = 1858;
+		Unresolved48_GEMGJHAGLMH arena_settle = 2016;
+	}
+	repeated uint32 field_1 = 1;
+	Unresolved48_DFDOLMDCCMM field_2 = 2;
+	bool field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	repeated uint32 field_10 = 10;
+	Unresolved48_AEEFNDEALAO field_11 = 11;
+	Unresolved48_EEOFDNNLDOK field_14 = 14;
+	repeated Unresolved48_LIIBENDPBIH field_15 = 15;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_CCCAPDDIJAO {
+	string field_2 = 2;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	bool field_8 = 8;
+	bool field_10 = 10;
+	uint32 field_12 = 12;
+	uint32 scene_id = 15;
+}

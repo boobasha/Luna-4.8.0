@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FIAMFICHGHA.proto";
+import "Unresolved48_GJAOKKNHEEF.proto";
+import "Unresolved48_HLPNHINDODG.proto";
+import "Unresolved48_HPAHCEFLHLO.proto";
+import "Unresolved48_ILIIFCAIIDK.proto";
+message Unresolved48_OEIPANFGAKD {
+	oneof choice_1 {
+		Unresolved48_GJAOKKNHEEF racing_gallery_info = 50;
+		Unresolved48_HPAHCEFLHLO seek_furniture_gallery_info = 60;
+		Unresolved48_FIAMFICHGHA balloon_gallery_info = 461;
+		Unresolved48_HLPNHINDODG stake_play_info = 1299;
+		Unresolved48_ILIIFCAIIDK explosion_info = 1783;
+	}
+	uint32 field_13 = 13;
+}

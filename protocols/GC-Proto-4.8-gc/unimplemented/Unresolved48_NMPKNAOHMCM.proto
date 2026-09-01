@@ -1,0 +1,85 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ADIFMODDCKI.proto";
+import "Unresolved48_ALFIJHJGMJJ.proto";
+import "Unresolved48_BEFFAIAACEO.proto";
+import "Unresolved48_BNAPELLPCHM.proto";
+import "Unresolved48_CNADGEKCIIJ.proto";
+import "Unresolved48_DCLDCHLDILM.proto";
+import "Unresolved48_DDIPFPEACEO.proto";
+import "Unresolved48_DDPMNLFDJHM.proto";
+import "Unresolved48_DMMNAFHKHFC.proto";
+import "Unresolved48_DOEGGFBKBDB.proto";
+import "Unresolved48_ECKFCPNOIIF.proto";
+import "Unresolved48_EFMANNAHEEB.proto";
+import "Unresolved48_EHOMCEJMJDO.proto";
+import "Unresolved48_EMAILLIDPLF.proto";
+import "Unresolved48_FLFPIFJGPLO.proto";
+import "Unresolved48_GJMLMPNALHI.proto";
+import "Unresolved48_HAOAKBJIJCC.proto";
+import "Unresolved48_HOHNCFCEIAM.proto";
+import "Unresolved48_HPIMFJCBHOP.proto";
+import "Unresolved48_IGMLOGIMFLP.proto";
+import "Unresolved48_IHMIEMHKHCE.proto";
+import "Unresolved48_JOMIHCBLGIH.proto";
+import "Unresolved48_KGIDNBMOGDH.proto";
+import "Unresolved48_KMHJDDHDEAN.proto";
+import "Unresolved48_LAPHPDLCNML.proto";
+import "Unresolved48_LFPGGNHGKKJ.proto";
+import "Unresolved48_LHJFNJJNFLF.proto";
+import "Unresolved48_MEPKBGFGMEP.proto";
+import "Unresolved48_MHBLOEEJIIL.proto";
+import "Unresolved48_MHBNEOFGBOO.proto";
+import "Unresolved48_MKDDLJJOOOI.proto";
+import "Unresolved48_NDFOKHENEHA.proto";
+import "Unresolved48_NDMDBCBFINA.proto";
+import "Unresolved48_NPMCFAKDMBC.proto";
+import "Unresolved48_OPMGDLJDEEG.proto";
+import "Unresolved48_PEELCAAOCIG.proto";
+import "Unresolved48_PKBJIJKCMOM.proto";
+message Unresolved48_NMPKNAOHMCM {
+	oneof choice_1 {
+		Unresolved48_GJMLMPNALHI remove_cards = 2;
+		Unresolved48_HPIMFJCBHOP add_dice = 3;
+		Unresolved48_EFMANNAHEEB phase_change = 4;
+		Unresolved48_CNADGEKCIIJ add_cards = 5;
+		Unresolved48_KGIDNBMOGDH pass = 6;
+		Unresolved48_ADIFMODDCKI skill_result = 7;
+		Unresolved48_JOMIHCBLGIH move_card = 8;
+		Unresolved48_BNAPELLPCHM dice_roll = 9;
+		Unresolved48_EHOMCEJMJDO cost_dice = 10;
+		Unresolved48_BEFFAIAACEO select_on_stage = 11;
+		Unresolved48_PKBJIJKCMOM char_die = 12;
+		Unresolved48_ALFIJHJGMJJ token_change = 13;
+		Unresolved48_DDPMNLFDJHM use_skill = 14;
+		Unresolved48_MHBLOEEJIIL dice_reroll = 15;
+		Unresolved48_NDMDBCBFINA op_timer = 302;
+		Unresolved48_IGMLOGIMFLP waiting_list_change = 310;
+		Unresolved48_ECKFCPNOIIF modify_add = 328;
+		Unresolved48_LFPGGNHGKKJ cost_revise = 402;
+		Unresolved48_DMMNAFHKHFC duel_data_change = 619;
+		Unresolved48_MEPKBGFGMEP client_perform = 668;
+		Unresolved48_HAOAKBJIJCC zone_shuffle = 722;
+		Unresolved48_OPMGDLJDEEG pve_intention_change = 753;
+		Unresolved48_KMHJDDHDEAN use_skill_end = 1043;
+		Unresolved48_DOEGGFBKBDB pve_intention_info = 1120;
+		Unresolved48_MKDDLJJOOOI skill_limits_change = 1136;
+		Unresolved48_DCLDCHLDILM reaction_begin = 1163;
+		Unresolved48_FLFPIFJGPLO reaction_end = 1279;
+		Unresolved48_MHBNEOFGBOO update_controller = 1301;
+		Unresolved48_PEELCAAOCIG select_on_stage_by_effect = 1475;
+		Unresolved48_EMAILLIDPLF game_over = 1495;
+		Unresolved48_LAPHPDLCNML phase_continue = 1549;
+		Unresolved48_LHJFNJJNFLF new_card = 1594;
+		Unresolved48_NDFOKHENEHA card_henshin = 1600;
+		Unresolved48_NPMCFAKDMBC no_damage_skill_result = 1609;
+		Unresolved48_HOHNCFCEIAM card_update = 1728;
+		Unresolved48_DDIPFPEACEO use_legend = 1902;
+		Unresolved48_IHMIEMHKHCE modify_remove = 1969;
+	}
+}

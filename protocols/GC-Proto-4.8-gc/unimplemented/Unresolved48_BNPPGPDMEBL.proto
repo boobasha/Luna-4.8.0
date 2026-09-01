@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FKLCCJIPKCI.proto";
+message Unresolved48_BNPPGPDMEBL {
+	oneof choice_1 {
+		Unresolved48_FKLCCJIPKCI offering_pari_detail_data = 178;
+	}
+	uint32 field_2 = 2;
+	map<uint32, uint32> field_6 = 6;
+	bool field_10 = 10;
+	repeated uint32 field_12 = 12;
+	bool field_13 = 13;
+	uint32 level = 15;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NPOLCAMNEJM.proto";
+message Unresolved48_ILJAAEHNCPO {
+	repeated Unresolved48_NPOLCAMNEJM field_5 = 5;
+	bool field_10 = 10;
+}

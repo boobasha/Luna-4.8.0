@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HPBDBFGACJC.proto";
+message Unresolved48_KAKIJFDPPGK {
+	Unresolved48_HPBDBFGACJC field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	repeated uint32 BINIODOGKKG = 4;
+	Unresolved48_HPBDBFGACJC GAIEFNGBBGI = 5;
+	uint32 field_6 = 6;
+	Unresolved48_HPBDBFGACJC field_7 = 7;
+	repeated uint32 field_8 = 8;
+	repeated uint32 field_9 = 9;
+	repeated NPFANHCBKIK field_10 = 10;
+	repeated Unresolved48_HPBDBFGACJC field_12 = 12;
+	uint32 field_13 = 13;
+	uint32 field_15 = 15;
+	// CmdId: - | MergeFrom: 0x7B2E370 | WriteTo: 0x7B2E100
+	message NPFANHCBKIK {
+		uint32 field_4 = 4;
+		repeated uint32 field_5 = 5;
+	}
+}

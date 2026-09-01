@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PLLNONEHHBN.proto";
+message PathfindingEnterSceneReq {
+	uint32 scene_id = 1;
+	repeated Unresolved48_PLLNONEHHBN field_2 = 2;
+	uint32 field_6 = 6;
+	bool field_7 = 7;
+	uint32 field_8 = 8;
+	repeated int32 field_12 = 12;
+	uint32 field_13 = 13;
+}

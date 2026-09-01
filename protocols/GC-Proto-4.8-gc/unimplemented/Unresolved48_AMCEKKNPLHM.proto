@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DIHKNLOHANC.proto";
+message Unresolved48_AMCEKKNPLHM {
+	int32 retcode = 1;
+	uint32 param = 10;
+	Unresolved48_DIHKNLOHANC field_14 = 14;
+	uint32 target_uid = 15;
+}

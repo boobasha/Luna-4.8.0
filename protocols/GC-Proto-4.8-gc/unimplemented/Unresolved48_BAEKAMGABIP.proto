@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_BAEKAMGABIP {
+	Unresolved48_BNLPFBMPCMG field_1 = 1;
+	float field_2 = 2;
+}

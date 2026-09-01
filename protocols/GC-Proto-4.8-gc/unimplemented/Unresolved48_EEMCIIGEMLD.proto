@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_APKDNKJNCEB.proto";
+import "Unresolved48_EGOBEPMGODL.proto";
+import "Unresolved48_KAEIGMMBIML.proto";
+message Unresolved48_EEMCIIGEMLD {
+	repeated uint32 field_2 = 2;
+	Unresolved48_APKDNKJNCEB field_5 = 5;
+	Unresolved48_KAEIGMMBIML field_6 = 6;
+	Unresolved48_EGOBEPMGODL field_12 = 12;
+}

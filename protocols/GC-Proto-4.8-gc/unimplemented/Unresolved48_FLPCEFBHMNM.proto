@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LALJJEIBPFK.proto";
+message Unresolved48_FLPCEFBHMNM {
+	Unresolved48_LALJJEIBPFK ILNPCOBCDGP = 1;
+	CMOHIIGJINO MNDALIKGIPH = 2;
+	// CmdId: - | MergeFrom: 0x72863E0 | WriteTo: 0x7286190
+	message CMOHIIGJINO {
+		uint32 field_1 = 1;
+		bool field_2 = 2;
+	}
+}

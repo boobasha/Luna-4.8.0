@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JDNLNLBPGCP.proto";
+import "Unresolved48_LGHOCLDKEEC.proto";
+message Unresolved48_LFIAPNCAMDM {
+	Unresolved48_LGHOCLDKEEC field_3 = 3;
+	uint32 entity_id = 7;
+	Unresolved48_JDNLNLBPGCP field_14 = 14;
+}

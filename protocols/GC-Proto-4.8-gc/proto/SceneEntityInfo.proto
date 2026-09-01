@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CEACMPAJIDH.proto";
+import "Unresolved48_CNEGEPDNLGP.proto";
+import "Unresolved48_DPIIFNKDJEP.proto";
+import "Unresolved48_EHIENGBKMOH.proto";
+import "Unresolved48_GHABOLCDKCI.proto";
+import "Unresolved48_HJDGOKHOCPP.proto";
+import "Unresolved48_IAOKNCHCPII.proto";
+import "Unresolved48_IFDCBLGNKOI.proto";
+import "Unresolved48_IIGBAAECCFL.proto";
+import "Unresolved48_JGGFKALHBFJ.proto";
+import "Unresolved48_LKEGNLGAKNB.proto";
+import "Unresolved48_MFFIAIKKDFA.proto";
+import "Unresolved48_PIEOCPPOHJF.proto";
+message SceneEntityInfo {
+	oneof choice_1 {
+		Unresolved48_MFFIAIKKDFA avatar = 10;
+		Unresolved48_CEACMPAJIDH monster = 11;
+		Unresolved48_IIGBAAECCFL npc = 12;
+		Unresolved48_IFDCBLGNKOI gadget = 13;
+	}
+	Unresolved48_GHABOLCDKCI field_1 = 1;
+	uint32 entity_id = 2;
+	string field_3 = 3;
+	Unresolved48_DPIIFNKDJEP field_4 = 4;
+	repeated Unresolved48_IAOKNCHCPII field_5 = 5;
+	repeated Unresolved48_JGGFKALHBFJ field_6 = 6;
+	uint32 field_7 = 7;
+	repeated Unresolved48_LKEGNLGAKNB field_9 = 9;
+	uint32 field_17 = 17;
+	uint32 field_18 = 18;
+	Unresolved48_HJDGOKHOCPP field_19 = 19;
+	repeated Unresolved48_CNEGEPDNLGP field_20 = 20;
+	Unresolved48_PIEOCPPOHJF field_21 = 21;
+	repeated string field_22 = 22;
+	repeated Unresolved48_EHIENGBKMOH field_23 = 23;
+}

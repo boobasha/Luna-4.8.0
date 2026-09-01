@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FGCJGHMOCEE.proto";
+import "Unresolved48_FGPBHHEHLBP.proto";
+import "Unresolved48_FOJHJNMANKP.proto";
+import "Unresolved48_HKJGCAOEAFD.proto";
+import "Unresolved48_PKHFOAOPOFN.proto";
+message PlayerLoginRsp {
+	uint32 field_1 = 1;
+	int32 retcode = 2;
+	bytes field_3 = 3;
+	bool field_5 = 5;
+	uint64 field_6 = 6;
+	uint32 target_uid = 7;
+	uint32 field_8 = 8;
+	string field_9 = 9;
+	bool field_10 = 10;
+	bool field_11 = 11;
+	int32 field_12 = 12;
+	uint32 field_13 = 13;
+	map<string, int32> field_14 = 14;
+	bool field_169 = 169;
+	Unresolved48_HKJGCAOEAFD field_297 = 297;
+	Unresolved48_FGPBHHEHLBP field_365 = 365;
+	bool field_421 = 421;
+	string field_477 = 477;
+	bool field_501 = 501;
+	uint32 field_551 = 551;
+	bytes field_597 = 597;
+	double field_797 = 797;
+	string field_816 = 816;
+	string field_868 = 868;
+	string field_906 = 906;
+	bool field_984 = 984;
+	string field_1033 = 1033;
+	string field_1176 = 1176;
+	bool field_1293 = 1293;
+	repeated Unresolved48_FGCJGHMOCEE field_1615 = 1615;
+	Unresolved48_FGPBHHEHLBP field_1641 = 1641;
+	string field_1720 = 1720;
+	repeated Unresolved48_PKHFOAOPOFN field_1786 = 1786;
+	map<uint32, Unresolved48_FOJHJNMANKP> field_1849 = 1849;
+	string field_1984 = 1984;
+	string field_2039 = 2039;
+	bool field_2047 = 2047;
+}

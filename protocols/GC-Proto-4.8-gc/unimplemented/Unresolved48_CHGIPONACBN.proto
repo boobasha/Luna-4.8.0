@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BEPANCCPOFO.proto";
+message Unresolved48_CHGIPONACBN {
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_5 = 5;
+	bool field_8 = 8;
+	Unresolved48_BEPANCCPOFO field_10 = 10;
+}

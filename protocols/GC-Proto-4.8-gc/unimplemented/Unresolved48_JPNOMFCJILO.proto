@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CFBICIENMPB.proto";
+import "Unresolved48_IGKBLHJLLPK.proto";
+import "Unresolved48_LFIAPNCAMDM.proto";
+import "Unresolved48_LGHOCLDKEEC.proto";
+import "Unresolved48_LHAEJHJLJJI.proto";
+message Unresolved48_JPNOMFCJILO {
+	oneof choice_1 {
+		Unresolved48_IGKBLHJLLPK camera_info = 499;
+		Unresolved48_LFIAPNCAMDM creator_info = 770;
+		Unresolved48_LGHOCLDKEEC location_info = 795;
+		Unresolved48_CFBICIENMPB sorush_info = 953;
+		Unresolved48_LHAEJHJLJJI thunder_bird_feather_info = 1695;
+	}
+	bool field_38 = 38;
+}

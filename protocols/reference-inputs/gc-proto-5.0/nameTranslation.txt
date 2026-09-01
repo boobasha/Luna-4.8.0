@@ -1,0 +1,4 @@
+# NAMETRANSLATION MANUAL, TODO
+AICHHOBNIJK -> AbilityString
+NEOLBFJNJNA -> type
+CBFOMLLHKKK -> AbilityAttachedModifier

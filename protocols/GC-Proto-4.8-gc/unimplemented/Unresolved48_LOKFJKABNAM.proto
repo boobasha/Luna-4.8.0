@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FGPBHHEHLBP.proto";
+message Unresolved48_LOKFJKABNAM {
+	uint32 field_1 = 1;
+	string field_2 = 2;
+	AGEMGIOEFOP field_3 = 3;
+	string field_5 = 5;
+	uint32 field_7 = 7;
+	bool field_8 = 8;
+	string field_9 = 9;
+	string field_14 = 14;
+	Unresolved48_FGPBHHEHLBP field_15 = 15;
+	enum AGEMGIOEFOP {
+		AGEMGIOEFOP_OP_TYPE_NONE = 0;
+		AGEMGIOEFOP_OP_TYPE_RELOGIN = 1;
+		AGEMGIOEFOP_OP_TYPE_MP_RELOGIN = 2;
+	}
+}

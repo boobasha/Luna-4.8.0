@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JNOIODIBBEG.proto";
+message Unresolved48_OAOBCKOGGII {
+	Unresolved48_JNOIODIBBEG field_10 = 10;
+	int32 retcode = 12;
+}

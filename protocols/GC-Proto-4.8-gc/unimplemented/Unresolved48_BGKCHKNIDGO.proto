@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MFPPACOLHNA.proto";
+message Unresolved48_BGKCHKNIDGO {
+	uint32 field_3 = 3;
+	repeated Unresolved48_MFPPACOLHNA field_13 = 13;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_HCLMPPDOLPP {
+	CBFNILBCJDC field_1 = 1;
+	string field_15 = 15;
+	enum CBFNILBCJDC {
+		CBFNILBCJDC_INVALID = 0;
+		CBFNILBCJDC_ENTER = 1;
+		CBFNILBCJDC_LEAVE = 2;
+	}
+}

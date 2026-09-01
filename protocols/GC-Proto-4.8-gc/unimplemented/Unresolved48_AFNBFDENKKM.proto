@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_AFNBFDENKKM {
+	GBAJGPPIOJL field_1 = 1;
+	repeated int32 field_2 = 2;
+	uint32 scene_id = 3;
+	Unresolved48_BNLPFBMPCMG field_4 = 4;
+	BDCNKLHMJBE field_6 = 6;
+	int32 field_7 = 7;
+	Unresolved48_BNLPFBMPCMG field_9 = 9;
+	bool field_10 = 10;
+	ABFMJFCPIIJ field_11 = 11;
+	repeated Unresolved48_BNLPFBMPCMG field_13 = 13;
+	int32 field_14 = 14;
+	enum BDCNKLHMJBE {
+		BDCNKLHMJBE_OPTION_NONE = 0;
+		BDCNKLHMJBE_OPTION_NORMAL = 1;
+		BDCNKLHMJBE_OPTION_FIRST_CAN_GO = 2;
+	}
+	enum GBAJGPPIOJL {
+		GBAJGPPIOJL_CLASSIC = 0;
+		GBAJGPPIOJL_TENDENCY = 1;
+		GBAJGPPIOJL_ADAPTIVE = 2;
+		GBAJGPPIOJL_INFLECTION = 3;
+	}
+	enum ABFMJFCPIIJ {
+		ABFMJFCPIIJ_ALL = 0;
+		ABFMJFCPIIJ_AIR = 1;
+		ABFMJFCPIIJ_WATER = 2;
+	}
+}

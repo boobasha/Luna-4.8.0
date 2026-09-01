@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_COPJIEGJNEN {
+	uint32 uid = 6;
+	map<uint32, uint32> field_14 = 14;
+	map<uint32, uint32> field_15 = 15;
+}

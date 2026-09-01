@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JFEOKKIJCDE.proto";
+message Unresolved48_LOLFDMIDOIC {
+	repeated Unresolved48_JFEOKKIJCDE field_14 = 14;
+	repeated uint32 field_1066 = 1066;
+}

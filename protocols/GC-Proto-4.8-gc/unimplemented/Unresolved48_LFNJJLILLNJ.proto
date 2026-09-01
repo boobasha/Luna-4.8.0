@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_LFNJJLILLNJ {
+	Unresolved48_BNLPFBMPCMG field_4 = 4;
+	CGAIIJPHHCJ field_8 = 8;
+	string field_12 = 12;
+	enum CGAIIJPHHCJ {
+		CGAIIJPHHCJ_PLAY_SOUND_NONE = 0;
+		CGAIIJPHHCJ_PLAY_SOUND_START = 1;
+		CGAIIJPHHCJ_PLAY_SOUND_STOP = 2;
+	}
+}

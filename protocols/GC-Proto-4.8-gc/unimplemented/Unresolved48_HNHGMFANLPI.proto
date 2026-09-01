@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LGFBAAFNEKM.proto";
+message Unresolved48_HNHGMFANLPI {
+	Unresolved48_LGFBAAFNEKM field_4 = 4;
+	uint32 field_6 = 6;
+	int32 retcode = 13;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PNKENDOKKPP.proto";
+message Unresolved48_KNMCJPLECME {
+	uint32 scene_id = 4;
+	Unresolved48_PNKENDOKKPP field_8 = 8;
+}

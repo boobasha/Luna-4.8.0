@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FFJHKBHIIAI {
+	OJKDMHBGNMF field_1 = 1;
+	enum OJKDMHBGNMF {
+		OJKDMHBGNMF_DISCONNECT = 0;
+		OJKDMHBGNMF_CLIENT_REQ = 1;
+		OJKDMHBGNMF_TIMEOUT = 2;
+		OJKDMHBGNMF_ADMIN_REQ = 3;
+		OJKDMHBGNMF_SERVER_CLOSE = 4;
+		OJKDMHBGNMF_GM_CLEAR = 5;
+		OJKDMHBGNMF_PLAYER_TRANSFER = 6;
+		OJKDMHBGNMF_CLIENT_CHECKSUM_INVALID = 7;
+		OJKDMHBGNMF_MUIP_MOVE_SAVE_WAIT = 8;
+	}
+}

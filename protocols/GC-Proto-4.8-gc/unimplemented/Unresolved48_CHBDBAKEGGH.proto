@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_APKDNKJNCEB.proto";
+import "Unresolved48_EGOBEPMGODL.proto";
+message Unresolved48_CHBDBAKEGGH {
+	Unresolved48_APKDNKJNCEB field_7 = 7;
+	repeated uint32 field_13 = 13;
+	Unresolved48_EGOBEPMGODL field_14 = 14;
+}

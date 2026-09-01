@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LMMIBCEACHI.proto";
+import "Unresolved48_MCKJBJEIABD.proto";
+message Unresolved48_KMAMNNHKNLB {
+	Unresolved48_LMMIBCEACHI field_2 = 2;
+	repeated uint32 field_6 = 6;
+	Unresolved48_LMMIBCEACHI field_8 = 8;
+	repeated Unresolved48_MCKJBJEIABD field_15 = 15;
+}

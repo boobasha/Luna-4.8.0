@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BAJLDOFNMPP.proto";
+import "Unresolved48_FDJPGELLKGP.proto";
+import "Unresolved48_GJOHPLFMDLA.proto";
+import "Unresolved48_HEFDGOMGABD.proto";
+import "Unresolved48_HNIBLNCDEBN.proto";
+import "Unresolved48_PEMALKDGDIE.proto";
+message Unresolved48_ADFNGJIJLEO {
+	oneof choice_1 {
+		Unresolved48_FDJPGELLKGP custom_dungeon_result_info = 929;
+		Unresolved48_BAJLDOFNMPP effigy_challenge_dungeon_result_info = 1707;
+		Unresolved48_HNIBLNCDEBN potion_dungeon_result_info = 1737;
+		Unresolved48_GJOHPLFMDLA channeller_slab_loop_dungeon_result_info = 1904;
+	}
+	uint32 field_1 = 1;
+	map<uint32, Unresolved48_HEFDGOMGABD> field_3 = 3;
+	uint32 field_5 = 5;
+	bool field_8 = 8;
+	Unresolved48_PEMALKDGDIE field_9 = 9;
+	uint32 field_10 = 10;
+	bool field_11 = 11;
+	uint32 field_15 = 15;
+}

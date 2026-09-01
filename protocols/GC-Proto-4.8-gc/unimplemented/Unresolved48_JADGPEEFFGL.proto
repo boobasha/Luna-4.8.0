@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IHIKADIJCLC.proto";
+message Unresolved48_JADGPEEFFGL {
+	Unresolved48_IHIKADIJCLC field_13 = 13;
+	uint64 field_15 = 15;
+}

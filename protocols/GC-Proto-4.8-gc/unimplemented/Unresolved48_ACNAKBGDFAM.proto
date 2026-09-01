@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_GIFMLCHPBAM.proto";
+message Unresolved48_ACNAKBGDFAM {
+	repeated Unresolved48_GIFMLCHPBAM field_7 = 7;
+}

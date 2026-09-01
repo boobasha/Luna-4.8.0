@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BCDDGPPOOBI.proto";
+message Unresolved48_KBFKACGMKIK {
+	bool field_1 = 1;
+	repeated Unresolved48_BCDDGPPOOBI field_10 = 10;
+}

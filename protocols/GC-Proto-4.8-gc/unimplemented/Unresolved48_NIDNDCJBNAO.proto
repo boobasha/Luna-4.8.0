@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CPPBEMPHODL.proto";
+message Unresolved48_NIDNDCJBNAO {
+	uint32 target_uid = 2;
+	Unresolved48_CPPBEMPHODL field_7 = 7;
+	int32 retcode = 15;
+}

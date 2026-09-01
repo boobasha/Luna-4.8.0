@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PNNNFNOGIDB.proto";
+message Unresolved48_LLHCDLAODGE {
+	Unresolved48_PNNNFNOGIDB field_6 = 6;
+	string field_12 = 12;
+}

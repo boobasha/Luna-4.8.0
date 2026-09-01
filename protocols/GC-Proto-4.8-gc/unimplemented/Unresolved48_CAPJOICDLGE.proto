@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_MMEGFDDCEJL.proto";
+message Unresolved48_CAPJOICDLGE {
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	Unresolved48_MMEGFDDCEJL field_6 = 6;
+	Unresolved48_BNLPFBMPCMG field_7 = 7;
+}

@@ -1,0 +1,27 @@
+# Copy this file to the Genshin Impact 4.8 executable directory and rename it to:
+#   lunagc-patch.toml
+#
+# The patch locates this file relative to GenshinImpact.exe/YuanShen.exe.
+# It must not depend on the injector's current working directory.
+
+config_version = 1
+
+[dispatch]
+# HTTP/SDK dispatch target and expected game UDP port. The server still has to
+# publish the same game port in its query_cur_region response.
+host = "127.0.0.1"
+port = 8088
+game_port = 22101
+scheme = "http"
+
+[diagnostics]
+# Diagnostics require a DLL built with the `diagnostics` Cargo feature as well as
+# this switch. Production builds should omit that feature completely.
+enabled = false
+
+# Open a native Windows console and mirror patch log lines into it.
+console_enabled = false
+
+# Create and append lunagc-patch.log next to the game executable.
+# Set false to keep diagnostics only in the native console.
+log_file_enabled = true

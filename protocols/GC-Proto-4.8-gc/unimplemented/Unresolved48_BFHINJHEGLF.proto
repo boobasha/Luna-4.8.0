@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CBJPGIANCCA.proto";
+message Unresolved48_BFHINJHEGLF {
+	Unresolved48_CBJPGIANCCA field_3 = 3;
+}

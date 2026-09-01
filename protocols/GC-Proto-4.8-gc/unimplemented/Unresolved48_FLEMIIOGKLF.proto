@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MKHABAICMMB.proto";
+message Unresolved48_FLEMIIOGKLF {
+	map<uint32, Unresolved48_MKHABAICMMB> field_2 = 2;
+	repeated uint64 field_4 = 4;
+	repeated uint32 field_8 = 8;
+}

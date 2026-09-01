@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ANMADBMAMOB.proto";
+import "Unresolved48_BIEFNCBOIHJ.proto";
+import "Unresolved48_GPCLPFLNOPH.proto";
+message Unresolved48_CEEMGMHHHLO {
+	oneof choice_1 {
+		Unresolved48_GPCLPFLNOPH chest_info = 8;
+		Unresolved48_ANMADBMAMOB shop_info = 15;
+	}
+	uint32 field_2 = 2;
+	bool field_3 = 3;
+	Unresolved48_BIEFNCBOIHJ field_10 = 10;
+}

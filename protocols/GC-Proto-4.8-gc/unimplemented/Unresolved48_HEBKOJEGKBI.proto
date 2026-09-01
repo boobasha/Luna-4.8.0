@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KCMOPACJHPH.proto";
+import "Unresolved48_KMHPBPPLOEO.proto";
+import "Unresolved48_OACEFNLPAPO.proto";
+message Unresolved48_HEBKOJEGKBI {
+	oneof choice_1 {
+		Unresolved48_KCMOPACJHPH client_collector_data = 11;
+		Unresolved48_KMHPBPPLOEO detector_data = 15;
+		Unresolved48_OACEFNLPAPO sky_crystal_detector_quick_use_result = 174865;
+	}
+	int32 retcode = 5;
+	uint32 field_10 = 10;
+}

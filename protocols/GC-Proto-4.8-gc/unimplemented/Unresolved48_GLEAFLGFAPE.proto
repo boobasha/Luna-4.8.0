@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HNICCPIINED.proto";
+message Unresolved48_GLEAFLGFAPE {
+	Unresolved48_HNICCPIINED field_4 = 4;
+	int32 retcode = 7;
+	uint32 field_8 = 8;
+	uint32 field_12 = 12;
+}

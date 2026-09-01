@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AMGMLEDINOI.proto";
+import "Unresolved48_NBGOCONAGIM.proto";
+import "Unresolved48_OGLFHCMECHA.proto";
+message Unresolved48_DIMKAEPJPMP {
+	oneof choice_1 {
+		Unresolved48_OGLFHCMECHA template_potion_info = 4;
+		uint32 exam_id = 8;
+	}
+	int32 retcode = 5;
+	Unresolved48_NBGOCONAGIM field_13 = 13;
+	Unresolved48_AMGMLEDINOI field_15 = 15;
+}

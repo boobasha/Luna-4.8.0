@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_GLBAOGBEEFC.proto";
+message Unresolved48_IHEPHEALEDJ {
+	Unresolved48_BNLPFBMPCMG field_1 = 1;
+	uint32 field_3 = 3;
+	repeated Unresolved48_GLBAOGBEEFC field_4 = 4;
+	uint32 field_9 = 9;
+	uint32 scene_id = 10;
+}

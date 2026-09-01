@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PMBIDNEICPI.proto";
+message Unresolved48_CGMMIHJGKMK {
+	int32 retcode = 1;
+	Unresolved48_PMBIDNEICPI field_6 = 6;
+}

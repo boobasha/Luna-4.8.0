@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_OLOAJMPCLOB {
+	oneof choice_1 {
+		int32 int_val = 2;
+		float float_val = 3;
+		bool bool_val = 4;
+	}
+	uint32 field_1 = 1;
+}

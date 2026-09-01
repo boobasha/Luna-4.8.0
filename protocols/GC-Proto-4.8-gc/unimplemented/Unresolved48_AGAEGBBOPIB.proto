@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HMBHHCHGEPF.proto";
+message Unresolved48_AGAEGBBOPIB {
+	uint32 field_2 = 2;
+	map<uint32, uint32> field_4 = 4;
+	string field_5 = 5;
+	string field_6 = 6;
+	Unresolved48_HMBHHCHGEPF field_7 = 7;
+	uint32 uid = 12;
+	string field_15 = 15;
+}

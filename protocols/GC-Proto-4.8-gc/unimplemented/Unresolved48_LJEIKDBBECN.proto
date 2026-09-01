@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KMBICMGGHNI.proto";
+message Unresolved48_LJEIKDBBECN {
+	int32 retcode = 2;
+	Unresolved48_KMBICMGGHNI field_5 = 5;
+	Unresolved48_KMBICMGGHNI field_14 = 14;
+}

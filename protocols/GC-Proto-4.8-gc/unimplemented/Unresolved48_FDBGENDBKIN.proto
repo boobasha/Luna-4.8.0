@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FFBGGFIKCIA.proto";
+message Unresolved48_FDBGENDBKIN {
+	Unresolved48_FFBGGFIKCIA field_10 = 10;
+	uint32 field_11 = 11;
+	bool field_13 = 13;
+}

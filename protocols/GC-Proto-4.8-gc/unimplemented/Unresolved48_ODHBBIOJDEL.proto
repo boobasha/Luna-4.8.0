@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CMHKJCLJHJE.proto";
+import "Unresolved48_MNPFMIPIIDO.proto";
+import "Unresolved48_PAFPJIIHHNH.proto";
+message Unresolved48_ODHBBIOJDEL {
+	oneof choice_1 {
+		Unresolved48_PAFPJIIHHNH chess_settle_info = 1035;
+		Unresolved48_CMHKJCLJHJE mechanicus_settle_info = 1744;
+		Unresolved48_MNPFMIPIIDO irodori_chess_settle_info = 1955;
+	}
+	uint32 field_3 = 3;
+	uint32 field_13 = 13;
+}

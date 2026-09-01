@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_POFLKPJPNPO.proto";
+message Unresolved48_CLNAEENCJAA {
+	uint32 field_4 = 4;
+	uint32 field_7 = 7;
+	uint32 field_8 = 8;
+	repeated Unresolved48_POFLKPJPNPO field_9 = 9;
+	enum AJOEPDOAKKB {
+		AJOEPDOAKKB_LOCKED = 0;
+		AJOEPDOAKKB_UNLOCK = 1;
+		AJOEPDOAKKB_FEEDABLE = 2;
+		AJOEPDOAKKB_FINISHED = 3;
+	}
+}

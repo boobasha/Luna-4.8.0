@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DMHOMMILFFF.proto";
+import "Unresolved48_PIGCPHDODCO.proto";
+message Unresolved48_PFAALNJPIPP {
+	int32 LGKLKHKAJNF = 4;
+	repeated COKFNAAFDOH field_11 = 11;
+	// CmdId: - | MergeFrom: 0xBA9ADA0 | WriteTo: 0xBA9AB60
+	message COKFNAAFDOH {
+		Unresolved48_PIGCPHDODCO field_1 = 1;
+		repeated Unresolved48_DMHOMMILFFF field_4 = 4;
+		GDDHEEIJMHE field_8 = 8;
+	}
+	enum GDDHEEIJMHE {
+		GDDHEEIJMHE_RENT_SUCC = 0;
+		GDDHEEIJMHE_RENT_LIMIT = 1;
+		GDDHEEIJMHE_RENT_REPEATED = 2;
+	}
+}

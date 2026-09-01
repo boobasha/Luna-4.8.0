@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NCOLBCJMEIO.proto";
+message Unresolved48_COMDPLJKFID {
+	uint32 field_1 = 1;
+	bool field_10 = 10;
+	map<uint32, Unresolved48_NCOLBCJMEIO> field_12 = 12;
+	uint32 field_13 = 13;
+}

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BFIGCOCGHED.proto";
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_NMMIINENCGN.proto";
+message Unresolved48_HIPHHDDOCEB {
+	oneof choice_1 {
+		Unresolved48_NMMIINENCGN npc_data = 6;
+		Unresolved48_BFIGCOCGHED suite_data = 7;
+	}
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	Unresolved48_BNLPFBMPCMG pos = 4;
+}

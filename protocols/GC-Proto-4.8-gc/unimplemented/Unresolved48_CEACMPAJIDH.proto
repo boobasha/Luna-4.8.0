@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BFKGCJNDHCO.proto";
+import "Unresolved48_KOAANEGDMNA.proto";
+import "Unresolved48_KOKLNOGFPFO.proto";
+import "Unresolved48_LIJKICELDFB.proto";
+import "Unresolved48_PBCIJAGIJAG.proto";
+message Unresolved48_CEACMPAJIDH {
+	oneof choice_1 {
+		Unresolved48_LIJKICELDFB fish_info = 50;
+		Unresolved48_BFKGCJNDHCO fishtank_fish_info = 51;
+	}
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	repeated Unresolved48_KOAANEGDMNA field_4 = 4;
+	uint32 field_5 = 5;
+	repeated uint32 field_6 = 6;
+	bool field_7 = 7;
+	uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	map<uint32, uint32> field_10 = 10;
+	uint32 field_11 = 11;
+	Unresolved48_PBCIJAGIJAG field_12 = 12;
+	uint32 field_13 = 13;
+	uint32 field_14 = 14;
+	uint32 field_15 = 15;
+	uint32 field_16 = 16;
+	uint32 field_17 = 17;
+	Unresolved48_KOKLNOGFPFO field_18 = 18;
+	uint32 field_19 = 19;
+	uint32 field_20 = 20;
+	uint32 field_21 = 21;
+	bool field_22 = 22;
+	uint32 field_23 = 23;
+}

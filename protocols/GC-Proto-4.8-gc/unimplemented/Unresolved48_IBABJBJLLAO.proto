@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AJIINOKPLCI.proto";
+import "Unresolved48_ECIBLJAFDPB.proto";
+import "Unresolved48_EOBEKDCLGNI.proto";
+import "Unresolved48_LHDOHKKJEMA.proto";
+import "Unresolved48_MILNCMFDNAC.proto";
+import "Unresolved48_OADDNFHGALD.proto";
+import "Unresolved48_OCNPPBPDIFH.proto";
+message Unresolved48_IBABJBJLLAO {
+	oneof choice_1 {
+		Unresolved48_OCNPPBPDIFH reliquary_response = 95;
+		Unresolved48_OADDNFHGALD element_weapon_response = 185;
+		Unresolved48_MILNCMFDNAC reliquary_set_response = 580;
+		Unresolved48_ECIBLJAFDPB element_reliquary_set_response = 705;
+		Unresolved48_EOBEKDCLGNI element_reliquary_response = 733;
+		Unresolved48_AJIINOKPLCI skill_response = 1287;
+		Unresolved48_LHDOHKKJEMA weapon_response = 1543;
+	}
+	uint32 field_3 = 3;
+	uint32 field_11 = 11;
+	int32 retcode = 12;
+}

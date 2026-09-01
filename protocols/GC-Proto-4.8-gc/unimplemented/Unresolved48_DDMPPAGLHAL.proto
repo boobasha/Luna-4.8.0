@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EDABIINBLEJ.proto";
+message Unresolved48_DDMPPAGLHAL {
+	Unresolved48_EDABIINBLEJ field_9 = 9;
+	int32 retcode = 14;
+}

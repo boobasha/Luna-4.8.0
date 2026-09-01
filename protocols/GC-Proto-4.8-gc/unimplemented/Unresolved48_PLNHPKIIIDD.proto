@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ACDCPMMICMA.proto";
+import "Unresolved48_HCIDABDLJGN.proto";
+import "Unresolved48_HPBDBFGACJC.proto";
+message Unresolved48_PLNHPKIIIDD {
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	repeated uint32 field_7 = 7;
+	repeated uint32 field_8 = 8;
+	uint32 field_10 = 10;
+	uint32 field_11 = 11;
+	uint32 field_12 = 12;
+	Unresolved48_HCIDABDLJGN field_13 = 13;
+	bool field_14 = 14;
+	uint32 field_15 = 15;
+	uint32 field_317 = 317;
+	uint32 field_444 = 444;
+	uint32 field_974 = 974;
+	uint32 field_1076 = 1076;
+	uint32 field_1235 = 1235;
+	uint32 field_1366 = 1366;
+	repeated Unresolved48_ACDCPMMICMA field_1432 = 1432;
+	uint32 field_1503 = 1503;
+	bool field_1568 = 1568;
+	repeated Unresolved48_HPBDBFGACJC field_1720 = 1720;
+	repeated uint32 field_1806 = 1806;
+}

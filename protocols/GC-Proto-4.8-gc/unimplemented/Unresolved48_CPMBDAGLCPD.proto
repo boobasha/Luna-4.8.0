@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_CPMBDAGLCPD {
+	UNRESOLVED48__C_P_M_B_D_A_G_L_C_P_D_VALUE_0_1 = 0;
+	UNRESOLVED48__C_P_M_B_D_A_G_L_C_P_D_VALUE_1_2 = 1;
+	UNRESOLVED48__C_P_M_B_D_A_G_L_C_P_D_VALUE_2_3 = 2;
+}

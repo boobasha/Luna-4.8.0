@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ADNHEAMFEHF.proto";
+import "Unresolved48_BMNIKGGOCPI.proto";
+message Unresolved48_FBPIEMEKGNN {
+	bool field_7 = 7;
+	uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_10 = 10;
+	repeated Unresolved48_ADNHEAMFEHF field_12 = 12;
+	repeated Unresolved48_BMNIKGGOCPI field_15 = 15;
+}

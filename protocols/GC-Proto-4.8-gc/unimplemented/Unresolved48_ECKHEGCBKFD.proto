@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_HBLKDINLBMN.proto";
+import "Unresolved48_KLEIMLNKLKI.proto";
+message Unresolved48_ECKHEGCBKFD {
+	oneof choice_1 {
+		Unresolved48_KLEIMLNKLKI cylinder_size = 180;
+		float sphere_radius = 408;
+		Unresolved48_HBLKDINLBMN polygon_size = 462;
+		Unresolved48_BNLPFBMPCMG cubic_size = 1438;
+	}
+	Unresolved48_BNLPFBMPCMG pos = 3;
+	uint32 field_5 = 5;
+	uint32 field_7 = 7;
+	uint32 field_9 = 9;
+}

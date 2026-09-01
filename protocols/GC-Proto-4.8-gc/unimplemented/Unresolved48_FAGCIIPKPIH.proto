@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FAGCIIPKPIH {
+	int32 retcode = 1;
+	uint32 field_4 = 4;
+	uint32 field_9 = 9;
+}

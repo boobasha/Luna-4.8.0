@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LLPHFKAABIC.proto";
+message Unresolved48_GOLFAJEGBEH {
+	int32 retcode = 3;
+	Unresolved48_LLPHFKAABIC field_6 = 6;
+	string field_7 = 7;
+}

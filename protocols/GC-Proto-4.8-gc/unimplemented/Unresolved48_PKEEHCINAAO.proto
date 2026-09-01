@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CKKNIINBIPC.proto";
+message Unresolved48_PKEEHCINAAO {
+	uint32 field_5 = 5;
+	Unresolved48_CKKNIINBIPC field_8 = 8;
+}

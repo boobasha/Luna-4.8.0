@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EGGFAJOMIHA.proto";
+message Unresolved48_PAGKOAPLEKE {
+	uint32 field_3 = 3;
+	Unresolved48_EGGFAJOMIHA field_9 = 9;
+}

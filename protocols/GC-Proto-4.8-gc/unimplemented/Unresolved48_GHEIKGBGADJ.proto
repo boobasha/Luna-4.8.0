@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_GHEPGNKCDMA.proto";
+import "Unresolved48_OGLFHCMECHA.proto";
+message Unresolved48_GHEIKGBGADJ {
+	Unresolved48_OGLFHCMECHA field_2 = 2;
+	map<uint32, Unresolved48_GHEPGNKCDMA> field_4 = 4;
+	uint32 field_6 = 6;
+	uint32 field_11 = 11;
+	bool field_12 = 12;
+	Unresolved48_GHEPGNKCDMA field_13 = 13;
+}

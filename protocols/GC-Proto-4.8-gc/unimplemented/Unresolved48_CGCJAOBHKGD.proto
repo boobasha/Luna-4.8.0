@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_CGCJAOBHKGD {
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_9 = 9;
+	uint32 field_10 = 10;
+	uint64 avatar_guid = 12;
+	uint32 entity_id = 13;
+}

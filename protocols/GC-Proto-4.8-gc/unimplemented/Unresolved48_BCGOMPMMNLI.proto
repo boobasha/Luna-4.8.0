@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_DFONOKNIOLD.proto";
+message Unresolved48_BCGOMPMMNLI {
+	int32 field_5 = 5;
+	repeated Unresolved48_BNLPFBMPCMG field_6 = 6;
+	repeated Unresolved48_DFONOKNIOLD field_9 = 9;
+	int32 retcode = 11;
+	POEJEFFBDAP field_12 = 12;
+	repeated Unresolved48_BNLPFBMPCMG field_14 = 14;
+	repeated Unresolved48_DFONOKNIOLD field_15 = 15;
+	enum POEJEFFBDAP {
+		POEJEFFBDAP_STATUS_FAIL = 0;
+		POEJEFFBDAP_STATUS_SUCC = 1;
+		POEJEFFBDAP_STATUS_PARTIAL = 2;
+	}
+}

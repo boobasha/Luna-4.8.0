@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ABOEPKELPHA.proto";
+import "Unresolved48_BAIJODEGADJ.proto";
+import "Unresolved48_FKGGMHKJHHM.proto";
+import "Unresolved48_HJANOKGBGAC.proto";
+import "Unresolved48_KNNNNDLGBMC.proto";
+message Unresolved48_OFJALLKBHPB {
+	oneof choice_1 {
+		Unresolved48_BAIJODEGADJ sync_ping = 5;
+		Unresolved48_KNNNNDLGBMC sync_action = 6;
+		Unresolved48_FKGGMHKJHHM sync_finish_game = 10;
+		Unresolved48_HJANOKGBGAC sync_create_connect = 11;
+		Unresolved48_ABOEPKELPHA sync_snap_shot = 12;
+	}
+	OMCJNMKPPKG field_7 = 7;
+	int32 retcode = 13;
+	enum OMCJNMKPPKG {
+		OMCJNMKPPKG_NONE = 0;
+		OMCJNMKPPKG_CREATE_CONNECT = 1;
+		OMCJNMKPPKG_START_GAME = 2;
+		OMCJNMKPPKG_PING = 3;
+		OMCJNMKPPKG_FINISH_GAME = 4;
+		OMCJNMKPPKG_SNAP_SHOT = 5;
+		OMCJNMKPPKG_ACTION = 6;
+	}
+}

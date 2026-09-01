@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_NADMEJEHJHE {
+	int32 LGKLKHKAJNF = 2;
+	repeated KNJIIKAGCHA field_5 = 5;
+	// CmdId: - | MergeFrom: 0xB0FB600 | WriteTo: 0xB0FB0D0
+	message KNJIIKAGCHA {
+		uint32 field_2 = 2;
+		fixed32 field_6 = 6;
+		uint32 field_11 = 11;
+		uint32 field_12 = 12;
+	}
+}

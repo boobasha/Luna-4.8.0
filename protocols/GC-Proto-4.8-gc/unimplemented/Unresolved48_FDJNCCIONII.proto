@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_FDJNCCIONII {
+	oneof choice_1 {
+		uint32 slot_id = 645;
+		uint32 furniture_suite_id = 951;
+	}
+	repeated Unresolved48_LIIBENDPBIH field_6 = 6;
+	repeated uint64 field_13 = 13;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LBMKHNDFCAM.proto";
+message Unresolved48_GPEHAMFHOBM {
+	repeated Unresolved48_LBMKHNDFCAM field_2 = 2;
+	uint32 field_3 = 3;
+	bool field_6 = 6;
+	bool field_9 = 9;
+	uint32 field_10 = 10;
+	uint32 field_13 = 13;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DOGGCFOMAKN.proto";
+import "Unresolved48_HBJFCOLDMLL.proto";
+message Unresolved48_KJMAGDPPHEP {
+	uint32 field_1 = 1;
+	repeated Unresolved48_DOGGCFOMAKN field_2 = 2;
+	Unresolved48_HBJFCOLDMLL field_3 = 3;
+}

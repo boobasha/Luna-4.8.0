@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EKKNNDOEEHP.proto";
+import "Unresolved48_FEMBDAMEKEN.proto";
+import "Unresolved48_GOBDDCEJAGI.proto";
+message Unresolved48_DAOBMGDBGNF {
+	oneof choice_1 {
+		Unresolved48_EKKNNDOEEHP first_stage_info = 1;
+		Unresolved48_GOBDDCEJAGI third_stage_info = 6;
+		Unresolved48_FEMBDAMEKEN second_stage_info = 13;
+	}
+	uint32 field_5 = 5;
+}

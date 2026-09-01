@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BKENNADPJJH.proto";
+import "Unresolved48_LAMMFENODFG.proto";
+message Unresolved48_GEOBGPCANLM {
+	repeated Unresolved48_LAMMFENODFG field_2 = 2;
+	bool field_10 = 10;
+	Unresolved48_BKENNADPJJH field_11 = 11;
+}

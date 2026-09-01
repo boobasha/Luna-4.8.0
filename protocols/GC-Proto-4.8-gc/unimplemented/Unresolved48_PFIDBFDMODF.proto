@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_PFIDBFDMODF {
+	bool field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_8 = 8;
+	repeated uint32 field_9 = 9;
+	bool field_10 = 10;
+	bool field_11 = 11;
+}

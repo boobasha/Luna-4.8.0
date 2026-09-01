@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NLIPHMPHAJL.proto";
+message Unresolved48_PBCCAKOKCON {
+	int32 retcode = 7;
+	Unresolved48_NLIPHMPHAJL field_13 = 13;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_DFDOLMDCCMM {
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_0_1 = 0;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_1_2 = 1;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_2_3 = 2;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_3_4 = 3;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_4_5 = 4;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_5_6 = 5;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_6_7 = 6;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_7_8 = 7;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_8_9 = 8;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_9_10 = 9;
+	UNRESOLVED48__D_F_D_O_L_M_D_C_C_M_M_VALUE_10_11 = 10;
+}

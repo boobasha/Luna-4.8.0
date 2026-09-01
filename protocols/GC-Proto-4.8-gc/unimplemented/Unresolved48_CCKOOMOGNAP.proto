@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_CCKOOMOGNAP {
+	repeated uint32 field_5 = 5;
+	int32 retcode = 6;
+	uint32 city_id = 8;
+	repeated Unresolved48_LIIBENDPBIH field_11 = 11;
+}

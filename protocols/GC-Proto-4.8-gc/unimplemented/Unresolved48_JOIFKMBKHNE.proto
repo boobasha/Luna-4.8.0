@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IEGABGILLFG.proto";
+import "Unresolved48_LLHADMMCGGB.proto";
+message Unresolved48_JOIFKMBKHNE {
+	oneof choice_1 {
+		Unresolved48_LLHADMMCGGB music_brief_info = 11;
+	}
+	uint64 field_4 = 4;
+	Unresolved48_IEGABGILLFG field_7 = 7;
+	int32 retcode = 12;
+	bool field_14 = 14;
+}

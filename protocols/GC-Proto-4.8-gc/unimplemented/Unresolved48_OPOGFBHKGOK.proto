@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_OPOGFBHKGOK {
+	oneof choice_1 {
+		uint32 trial_config_id = 9;
+		uint32 avatar_id = 10;
+		uint32 rent_avatar_id = 12;
+	}
+	bool field_1 = 1;
+}

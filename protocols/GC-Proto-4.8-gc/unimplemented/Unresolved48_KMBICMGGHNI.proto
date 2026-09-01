@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AHAFFJMLCOH.proto";
+import "Unresolved48_BOIBLDLGJDP.proto";
+import "Unresolved48_CLECCLKGHMG.proto";
+import "Unresolved48_DEAEKPFBIDJ.proto";
+import "Unresolved48_EPIOKKKFLLA.proto";
+import "Unresolved48_HFMDGGBPKIM.proto";
+import "Unresolved48_JJMEONMKJMC.proto";
+import "Unresolved48_KJMAGDPPHEP.proto";
+message Unresolved48_KMBICMGGHNI {
+	uint32 field_1 = 1;
+	uint64 field_2 = 2;
+	map<uint32, Unresolved48_HFMDGGBPKIM> field_3 = 3;
+	uint32 field_4 = 4;
+	repeated uint64 field_5 = 5;
+	repeated uint32 field_6 = 6;
+	map<uint32, float> field_7 = 7;
+	Unresolved48_KJMAGDPPHEP field_9 = 9;
+	map<uint32, Unresolved48_BOIBLDLGJDP> field_10 = 10;
+	uint32 field_11 = 11;
+	Unresolved48_JJMEONMKJMC field_12 = 12;
+	uint32 field_13 = 13;
+	repeated uint32 field_14 = 14;
+	map<uint32, uint32> field_15 = 15;
+	Unresolved48_AHAFFJMLCOH field_16 = 16;
+	map<uint32, uint32> field_17 = 17;
+	bool field_18 = 18;
+	uint32 field_19 = 19;
+	repeated uint32 field_20 = 20;
+	uint32 field_21 = 21;
+	repeated Unresolved48_CLECCLKGHMG field_22 = 22;
+	uint32 field_23 = 23;
+	repeated uint32 field_24 = 24;
+	uint32 field_25 = 25;
+	Unresolved48_EPIOKKKFLLA field_26 = 26;
+	uint32 field_27 = 27;
+	Unresolved48_DEAEKPFBIDJ field_28 = 28;
+	uint32 field_29 = 29;
+	uint32 field_30 = 30;
+	uint32 field_31 = 31;
+}

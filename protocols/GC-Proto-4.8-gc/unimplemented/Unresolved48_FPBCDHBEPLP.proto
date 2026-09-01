@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BELJCOMBOPP.proto";
+import "Unresolved48_FEDJICJNCFL.proto";
+import "Unresolved48_FJEFCNKNABJ.proto";
+import "Unresolved48_FOGBCHPAGKP.proto";
+import "Unresolved48_GAOMCCENBJF.proto";
+import "Unresolved48_GIEDGMDBGBH.proto";
+import "Unresolved48_KDFPJGJICAC.proto";
+import "Unresolved48_LOAICMJAIEN.proto";
+message Unresolved48_FPBCDHBEPLP {
+	oneof choice_1 {
+		Unresolved48_GAOMCCENBJF op_play_card = 1;
+		Unresolved48_GIEDGMDBGBH op_surrender = 4;
+		Unresolved48_FJEFCNKNABJ op_reboot = 5;
+		Unresolved48_LOAICMJAIEN op_redraw = 7;
+		Unresolved48_FOGBCHPAGKP op_select_on_stage = 8;
+		Unresolved48_BELJCOMBOPP op_pass = 9;
+		Unresolved48_KDFPJGJICAC op_reroll = 10;
+		Unresolved48_FEDJICJNCFL op_attack = 15;
+	}
+}

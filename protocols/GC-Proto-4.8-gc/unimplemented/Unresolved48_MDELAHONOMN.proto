@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EDKGNDPCGEH.proto";
+import "Unresolved48_IAJNOGIHOID.proto";
+message Unresolved48_MDELAHONOMN {
+	uint32 field_7 = 7;
+	Unresolved48_EDKGNDPCGEH field_11 = 11;
+	repeated Unresolved48_IAJNOGIHOID field_12 = 12;
+}

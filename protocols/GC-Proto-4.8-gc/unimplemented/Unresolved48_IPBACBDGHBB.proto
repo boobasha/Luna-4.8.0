@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BMEBBAJJMOI.proto";
+message Unresolved48_IPBACBDGHBB {
+	int32 retcode = 6;
+	map<uint32, Unresolved48_BMEBBAJJMOI> field_15 = 15;
+}

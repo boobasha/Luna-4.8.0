@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IHAHECEEMOE.proto";
+message Unresolved48_HDEMPLFMOAM {
+	repeated uint32 field_4 = 4;
+	repeated uint32 field_9 = 9;
+	int32 retcode = 14;
+	repeated Unresolved48_IHAHECEEMOE field_15 = 15;
+}

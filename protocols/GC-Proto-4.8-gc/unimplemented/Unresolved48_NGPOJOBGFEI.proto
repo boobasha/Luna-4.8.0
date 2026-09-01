@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JODJOALOCID.proto";
+import "Unresolved48_KFDFLJDPIPG.proto";
+message Unresolved48_NGPOJOBGFEI {
+	oneof choice_1 {
+		Unresolved48_JODJOALOCID gallery_settle_info = 2;
+		Unresolved48_KFDFLJDPIPG boss_settle_info = 14;
+	}
+	uint32 field_15 = 15;
+}

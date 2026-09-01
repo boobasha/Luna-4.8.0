@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_BDFFFKDJHLG {
+	IHIBKMNCCOB field_11 = 11;
+	enum IHIBKMNCCOB {
+		IHIBKMNCCOB_INVALID = 0;
+		IHIBKMNCCOB_KICK_BY_HOST = 1;
+		IHIBKMNCCOB_BACK_TO_MY_WORLD = 2;
+		IHIBKMNCCOB_HOME_BLOCKED = 3;
+		IHIBKMNCCOB_HOME_IN_EDIT_MODE = 4;
+		IHIBKMNCCOB_BY_MUIP = 5;
+		IHIBKMNCCOB_CUR_MODULE_CLOSED = 6;
+	}
+}

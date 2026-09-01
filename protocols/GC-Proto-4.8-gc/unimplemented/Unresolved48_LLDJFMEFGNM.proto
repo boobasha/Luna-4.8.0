@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_LLDJFMEFGNM {
+	uint32 field_2 = 2;
+	repeated uint32 field_5 = 5;
+	uint32 field_11 = 11;
+	repeated uint32 field_15 = 15;
+}

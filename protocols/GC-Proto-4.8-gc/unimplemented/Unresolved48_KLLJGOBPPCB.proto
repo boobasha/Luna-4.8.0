@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_KLLJGOBPPCB {
+	map<uint32, uint32> field_6 = 6;
+	repeated uint32 field_8 = 8;
+}

@@ -1,0 +1,85 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AEBHNKLPPBI.proto";
+import "Unresolved48_AEBJKKEKHMG.proto";
+import "Unresolved48_BLPBKEPMHAM.proto";
+import "Unresolved48_CIOKGKDPJPN.proto";
+import "Unresolved48_CKKNIINBIPC.proto";
+import "Unresolved48_CPCPFMOKGGJ.proto";
+import "Unresolved48_DCAJOPPLLHM.proto";
+import "Unresolved48_DKKHIOBCPLJ.proto";
+import "Unresolved48_EAICGFONDCN.proto";
+import "Unresolved48_EBGECAEGDFG.proto";
+import "Unresolved48_EPFAONGHOJG.proto";
+import "Unresolved48_FEJPLPGFMBM.proto";
+import "Unresolved48_FFIMGLMBEMN.proto";
+import "Unresolved48_GBBKIIEHAJK.proto";
+import "Unresolved48_JODGFOEDKCK.proto";
+import "Unresolved48_JPLAFGJPPME.proto";
+import "Unresolved48_KAKHHJHDGFI.proto";
+import "Unresolved48_KLJLBDNBFNG.proto";
+import "Unresolved48_KOMOPKDBMGJ.proto";
+import "Unresolved48_LALJJEIBPFK.proto";
+import "Unresolved48_LGPANEPBPAJ.proto";
+import "Unresolved48_MEONDDEHPNF.proto";
+import "Unresolved48_MIGJFKHKCDG.proto";
+import "Unresolved48_MLHKJADNLAB.proto";
+import "Unresolved48_MMOHNHMDIFP.proto";
+import "Unresolved48_MOPMNOCOGLF.proto";
+import "Unresolved48_OEKDHHEOIAA.proto";
+import "Unresolved48_OHFAOLEMOKL.proto";
+import "Unresolved48_OIFMALLHNCF.proto";
+message Unresolved48_IFDCBLGNKOI {
+	oneof choice_1 {
+		Unresolved48_EAICGFONDCN gather_gadget = 13;
+		Unresolved48_CPCPFMOKGGJ worktop = 14;
+		Unresolved48_OHFAOLEMOKL client_gadget = 15;
+		Unresolved48_MLHKJADNLAB weather = 17;
+		Unresolved48_MOPMNOCOGLF ability_gadget = 18;
+		Unresolved48_OEKDHHEOIAA statue_gadget = 19;
+		Unresolved48_OIFMALLHNCF boss_chest = 20;
+		Unresolved48_MMOHNHMDIFP blossom_chest = 41;
+		Unresolved48_DCAJOPPLLHM mp_play_reward = 42;
+		Unresolved48_FEJPLPGFMBM general_reward = 43;
+		Unresolved48_AEBHNKLPPBI offering_info = 44;
+		Unresolved48_DKKHIOBCPLJ foundation_info = 45;
+		Unresolved48_MEONDDEHPNF vehicle_info = 46;
+		Unresolved48_CIOKGKDPJPN shell_info = 47;
+		Unresolved48_MIGJFKHKCDG screen_info = 48;
+		Unresolved48_AEBJKKEKHMG fish_pool_info = 59;
+		Unresolved48_CKKNIINBIPC custom_gadget_tree_info = 60;
+		Unresolved48_BLPBKEPMHAM roguelike_gadget_info = 61;
+		Unresolved48_KAKHHJHDGFI night_crow_gadget_info = 62;
+		Unresolved48_EBGECAEGDFG deshret_obelisk_gadget_info = 63;
+		Unresolved48_KOMOPKDBMGJ coin_collect_operator_info = 64;
+		Unresolved48_GBBKIIEHAJK trifle_gadget = 67;
+	}
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	Unresolved48_LALJJEIBPFK field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_7 = 7;
+	bool field_8 = 8;
+	uint32 field_9 = 9;
+	bool field_10 = 10;
+	uint32 field_11 = 11;
+	uint32 field_21 = 21;
+	uint32 field_22 = 22;
+	Unresolved48_EPFAONGHOJG field_23 = 23;
+	repeated uint32 field_24 = 24;
+	uint32 field_25 = 25;
+	uint32 field_26 = 26;
+	Unresolved48_JPLAFGJPPME field_27 = 27;
+	uint32 field_28 = 28;
+	Unresolved48_JODGFOEDKCK field_100 = 100;
+	Unresolved48_FFIMGLMBEMN field_101 = 101;
+	Unresolved48_KLJLBDNBFNG field_102 = 102;
+	Unresolved48_LGPANEPBPAJ field_103 = 103;
+}

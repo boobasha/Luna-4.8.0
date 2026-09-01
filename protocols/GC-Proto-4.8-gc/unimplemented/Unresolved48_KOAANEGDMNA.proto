@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FIHLFNGAGBO.proto";
+import "Unresolved48_HFOCLFJBELD.proto";
+message Unresolved48_KOAANEGDMNA {
+	uint32 entity_id = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	uint64 field_4 = 4;
+	uint32 level = 5;
+	uint32 field_6 = 6;
+	Unresolved48_HFOCLFJBELD field_7 = 7;
+	map<uint32, uint32> field_8 = 8;
+	Unresolved48_FIHLFNGAGBO field_9 = 9;
+	bool field_10 = 10;
+}

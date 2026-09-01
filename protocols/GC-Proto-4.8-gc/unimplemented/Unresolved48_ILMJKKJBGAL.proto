@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_ILMJKKJBGAL {
+	repeated KBBNENCCCNP field_7 = 7;
+	// CmdId: - | MergeFrom: 0xA80A870 | WriteTo: 0xA80A4B0
+	message KBBNENCCCNP {
+		bool field_10 = 10;
+		uint32 field_11 = 11;
+		uint32 uid = 13;
+	}
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MBBABHJLNDN.proto";
+message Unresolved48_IGPDNBIELPF {
+	map<uint32, uint32> field_1 = 1;
+	Unresolved48_MBBABHJLNDN field_4 = 4;
+	repeated bool field_11 = 11;
+	repeated uint32 field_15 = 15;
+}

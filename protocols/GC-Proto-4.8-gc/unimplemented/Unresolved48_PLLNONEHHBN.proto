@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_KEBMLGICFFP.proto";
+import "Unresolved48_OMJAECCHMCE.proto";
+message Unresolved48_PLLNONEHHBN {
+	Unresolved48_KEBMLGICFFP field_1 = 1;
+	Unresolved48_BNLPFBMPCMG field_6 = 6;
+	HNBFIKCHNEE field_11 = 11;
+	Unresolved48_OMJAECCHMCE field_13 = 13;
+	int32 field_15 = 15;
+	enum HNBFIKCHNEE {
+		HNBFIKCHNEE_OBSTACLE_SHAPE_CAPSULE = 0;
+		HNBFIKCHNEE_OBSTACLE_SHAPE_BOX = 1;
+	}
+}

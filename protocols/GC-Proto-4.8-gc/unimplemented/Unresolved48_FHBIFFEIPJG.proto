@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FHBIFFEIPJG {
+	uint32 field_1 = 1;
+	uint32 dungeon_id = 2;
+	repeated uint64 field_7 = 7;
+	uint64 field_12 = 12;
+}

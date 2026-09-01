@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JGDEFCIPLFH.proto";
+message Unresolved48_AKIAMBMMAJP {
+	bool field_4 = 4;
+	map<uint32, uint32> field_5 = 5;
+	repeated Unresolved48_JGDEFCIPLFH field_6 = 6;
+	uint32 world_level = 11;
+}

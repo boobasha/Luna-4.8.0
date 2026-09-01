@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KNEPKBEKIMF.proto";
+message Unresolved48_EMOHKGMPAHO {
+	uint32 field_3 = 3;
+	Unresolved48_KNEPKBEKIMF field_4 = 4;
+	uint32 dungeon_id = 10;
+}

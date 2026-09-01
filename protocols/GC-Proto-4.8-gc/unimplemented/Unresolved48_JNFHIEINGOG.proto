@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DLBFMIIAPGG.proto";
+import "Unresolved48_JOBMLMILFKF.proto";
+message Unresolved48_JNFHIEINGOG {
+	Unresolved48_DLBFMIIAPGG map_layer_info = 4;
+	repeated string field_5 = 5;
+	repeated uint32 scene_tag_id_list = 7;
+	Unresolved48_JOBMLMILFKF field_10 = 10;
+}

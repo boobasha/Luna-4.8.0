@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_BBANEIONLLJ {
+	repeated Unresolved48_LIIBENDPBIH field_3 = 3;
+	repeated uint32 field_7 = 7;
+	uint32 city_id = 10;
+	int32 retcode = 11;
+}

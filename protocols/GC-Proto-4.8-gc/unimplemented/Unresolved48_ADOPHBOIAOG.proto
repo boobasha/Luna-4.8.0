@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_ADOPHBOIAOG {
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_0_1 = 0;
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_1_2 = 1;
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_2_3 = 2;
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_21_4 = 21;
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_41_5 = 41;
+	UNRESOLVED48__A_D_O_P_H_B_O_I_A_O_G_VALUE_51_6 = 51;
+}

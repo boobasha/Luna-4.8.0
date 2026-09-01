@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_GIFMLCHPBAM {
+	uint32 field_3 = 3;
+	uint32 field_6 = 6;
+	bool field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_10 = 10;
+	bool field_11 = 11;
+	uint32 field_13 = 13;
+}

@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_IJLNLHJFOFN {
+	oneof choice_1 {
+		CFHKENMEDEE quest_param = 8;
+		uint32 chapter_id = 9;
+		uint32 level = 11;
+	}
+	uint32 field_1 = 1;
+	KCGHHNMJPJI field_2 = 2;
+	// CmdId: - | MergeFrom: 0xDD1E310 | WriteTo: 0xDD1E030
+	message CFHKENMEDEE {
+		uint32 field_6 = 6;
+		uint32 field_10 = 10;
+	}
+	enum KCGHHNMJPJI {
+		KCGHHNMJPJI_LEVEL = 0;
+		KCGHHNMJPJI_QUEST = 1;
+	}
+}

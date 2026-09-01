@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_HPHJFGFKBFA {
+	bool field_6 = 6;
+	repeated uint32 field_7 = 7;
+	JCNEBMDGIPF field_8 = 8;
+	uint32 field_12 = 12;
+	repeated uint32 field_13 = 13;
+	enum JCNEBMDGIPF {
+		JCNEBMDGIPF_ITEM_EXCEED_LIMIT_MSG_DEFAULT = 0;
+		JCNEBMDGIPF_ITEM_EXCEED_LIMIT_MSG_TEXT = 1;
+		JCNEBMDGIPF_ITEM_EXCEED_LIMIT_MSG_DIALOG = 2;
+		JCNEBMDGIPF_ITEM_EXCEED_LIMIT_MSG_DIALOG_NONBLOCK = 3;
+	}
+}

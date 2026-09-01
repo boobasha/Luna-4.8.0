@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_KNKLKJIGCPI {
+	uint32 uid = 5;
+	repeated Unresolved48_LIIBENDPBIH field_6 = 6;
+	repeated Unresolved48_LIIBENDPBIH field_9 = 9;
+}

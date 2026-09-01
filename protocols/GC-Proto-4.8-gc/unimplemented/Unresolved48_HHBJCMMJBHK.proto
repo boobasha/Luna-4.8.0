@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LFIAPNCAMDM.proto";
+import "Unresolved48_LGHOCLDKEEC.proto";
+message Unresolved48_HHBJCMMJBHK {
+	oneof choice_1 {
+		Unresolved48_LGHOCLDKEEC location_info = 29;
+		Unresolved48_LFIAPNCAMDM widget_creator_info = 2016;
+	}
+	uint32 field_5 = 5;
+}

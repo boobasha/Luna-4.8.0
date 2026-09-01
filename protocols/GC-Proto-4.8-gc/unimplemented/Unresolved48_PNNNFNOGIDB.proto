@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_PNNNFNOGIDB {
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_0_1 = 0;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_1_2 = 1;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_2_3 = 2;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_3_4 = 3;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_4_5 = 4;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_5_6 = 5;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_6_7 = 6;
+	UNRESOLVED48__P_N_N_N_F_N_O_G_I_D_B_VALUE_7_8 = 7;
+}

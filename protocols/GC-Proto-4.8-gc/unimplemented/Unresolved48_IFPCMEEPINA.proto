@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MKCEIENLAAB.proto";
+message Unresolved48_IFPCMEEPINA {
+	repeated Unresolved48_MKCEIENLAAB field_11 = 11;
+	repeated Unresolved48_MKCEIENLAAB field_15 = 15;
+}

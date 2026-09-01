@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MNFLHOBPFOK.proto";
+message Unresolved48_MFKGACDGDIH {
+	uint32 field_12 = 12;
+	bool field_14 = 14;
+	Unresolved48_MNFLHOBPFOK field_15 = 15;
+}

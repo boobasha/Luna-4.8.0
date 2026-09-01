@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NKPBIFNHEPB.proto";
+message Unresolved48_LAJJOEABGAG {
+	uint32 entity_id = 5;
+	Unresolved48_NKPBIFNHEPB field_9 = 9;
+	uint32 pos = 11;
+	bool field_13 = 13;
+}

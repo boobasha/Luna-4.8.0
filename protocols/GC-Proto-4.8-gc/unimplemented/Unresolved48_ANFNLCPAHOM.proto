@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_ANFNLCPAHOM {
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_10 = 10;
+	uint32 field_11 = 11;
+	bool field_12 = 12;
+	uint32 field_15 = 15;
+}

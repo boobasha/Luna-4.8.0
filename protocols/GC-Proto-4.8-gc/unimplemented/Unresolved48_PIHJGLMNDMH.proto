@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_PIHJGLMNDMH {
+	UNRESOLVED48__P_I_H_J_G_L_M_N_D_M_H_VALUE_0_1 = 0;
+	UNRESOLVED48__P_I_H_J_G_L_M_N_D_M_H_VALUE_1_2 = 1;
+	UNRESOLVED48__P_I_H_J_G_L_M_N_D_M_H_VALUE_2_3 = 2;
+	UNRESOLVED48__P_I_H_J_G_L_M_N_D_M_H_VALUE_3_4 = 3;
+}

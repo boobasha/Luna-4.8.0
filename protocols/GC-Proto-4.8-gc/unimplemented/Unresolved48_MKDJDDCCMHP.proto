@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_OOMGPDDNPNI.proto";
+message Unresolved48_MKDJDDCCMHP {
+	string field_6 = 6;
+	repeated Unresolved48_OOMGPDDNPNI field_9 = 9;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LCENCLHNLMO.proto";
+import "Unresolved48_NJBGIDHBNPO.proto";
+message Unresolved48_OOPHABOGAGH {
+	uint32 dungeon_id = 7;
+	uint64 field_8 = 8;
+	uint32 field_9 = 9;
+	repeated Unresolved48_NJBGIDHBNPO field_11 = 11;
+	Unresolved48_LCENCLHNLMO field_12 = 12;
+}

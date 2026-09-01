@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_POBNKPGPGLB.proto";
+message Unresolved48_HPJODDCKAAF {
+	FHHHGJBCMIE field_1 = 1;
+	uint64 field_2 = 2;
+	uint64 field_3 = 3;
+	bool field_4 = 4;
+	Unresolved48_POBNKPGPGLB pos = 5;
+	uint32 peer_id = 6;
+	uint64 field_7 = 7;
+	enum FHHHGJBCMIE {
+		FHHHGJBCMIE_ACTION_TYPE_NONE = 0;
+		FHHHGJBCMIE_ACTION_TYPE_PLAYER_MOVE = 1;
+	}
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HHCECPJCNKA.proto";
+message Unresolved48_BBCIHMGEOLE {
+	uint32 field_1 = 1;
+	repeated uint32 field_4 = 4;
+	fixed32 field_9 = 9;
+	uint32 field_10 = 10;
+	repeated Unresolved48_HHCECPJCNKA field_12 = 12;
+	uint32 field_15 = 15;
+}

@@ -1,0 +1,56 @@
+syntax = "proto3";
+
+package proto48.dispatch;
+
+option java_package = "emu.grasscutter.net.proto48.dispatch";
+option java_outer_classname = "DispatchProto48";
+option java_multiple_files = true;
+
+// Minimal native 4.8 HTTP dispatch schema. Field numbers and wire types are
+// copied from the 4.8 client dump; unknown/unused fields are intentionally
+// omitted because protobuf preserves compatibility by field number.
+message RegionSimpleInfo48 {
+  string name = 1;
+  string title = 2;
+  string type = 3;
+  string dispatch_url = 4;
+}
+
+message QueryRegionListHttpRsp48 {
+  int32 retcode = 1;
+  repeated RegionSimpleInfo48 region_list = 2;
+  bytes client_secret_key = 5;
+  bytes client_custom_config_encrypted = 6;
+  bool enable_login_pc = 7;
+}
+
+message RegionInfo48 {
+  string gateserver_ip = 1;
+  uint32 gateserver_port = 2;
+}
+
+message ForceUpdateInfo48 {
+  string force_update_url = 1;
+}
+
+message StopServerInfo48 {
+  uint32 stop_begin_time = 1;
+  uint32 stop_end_time = 2;
+  string url = 3;
+  string content_msg = 4;
+}
+
+message QueryCurrRegionHttpRsp48 {
+  int32 retcode = 1;
+  string msg = 2;
+  RegionInfo48 region_info = 3;
+  bytes client_secret_key = 11;
+  bytes region_custom_config_encrypted = 12;
+  bytes client_region_custom_config_encrypted = 13;
+  string connect_gate_ticket = 14;
+
+  oneof detail {
+    ForceUpdateInfo48 force_update = 4;
+    StopServerInfo48 stop_server = 5;
+  }
+}

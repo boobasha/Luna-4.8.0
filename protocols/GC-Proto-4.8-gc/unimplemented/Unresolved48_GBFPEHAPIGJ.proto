@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AAILCEHEDIM.proto";
+import "Unresolved48_APKKCBDAFEI.proto";
+import "Unresolved48_JEGJEJIGLBG.proto";
+import "Unresolved48_MKELBFGFKCC.proto";
+message Unresolved48_GBFPEHAPIGJ {
+	oneof choice_1 {
+		Unresolved48_JEGJEJIGLBG coin_result = 218;
+		Unresolved48_MKELBFGFKCC card_result = 374;
+		Unresolved48_APKKCBDAFEI avatar_available_count_result = 1006;
+		Unresolved48_AAILCEHEDIM avatar_result = 1525;
+	}
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	bool field_7 = 7;
+}

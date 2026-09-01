@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message GetPlayerTokenReq {
+	uint32 field_1 = 1;
+	uint32 uid = 2;
+	string field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	string field_6 = 6;
+	string field_7 = 7;
+	uint32 field_8 = 8;
+	string field_9 = 9;
+	string field_10 = 10;
+	string field_11 = 11;
+	string field_12 = 12;
+	uint32 field_13 = 13;
+	bool field_14 = 14;
+	string field_15 = 15;
+	uint32 field_43 = 43;
+	string field_251 = 251;
+	string field_307 = 307;
+	string field_450 = 450;
+	uint32 field_470 = 470;
+	string field_647 = 647;
+	uint32 field_1226 = 1226;
+	string field_1419 = 1419;
+	uint32 field_1465 = 1465;
+	uint32 field_1548 = 1548;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PIGCPHDODCO.proto";
+message Unresolved48_LMGJJEJOPMO {
+	uint32 target_uid = 9;
+	Unresolved48_PIGCPHDODCO field_13 = 13;
+}

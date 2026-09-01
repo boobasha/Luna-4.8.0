@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_COOCKAIACIA.proto";
+import "Unresolved48_MPJLGAPPJOF.proto";
+message Unresolved48_LLFLOECIPFE {
+	bool field_1 = 1;
+	bool field_6 = 6;
+	uint32 field_8 = 8;
+	repeated Unresolved48_COOCKAIACIA field_10 = 10;
+	repeated Unresolved48_MPJLGAPPJOF field_11 = 11;
+	uint32 field_12 = 12;
+	repeated uint32 field_13 = 13;
+	uint32 field_14 = 14;
+	uint32 field_15 = 15;
+}

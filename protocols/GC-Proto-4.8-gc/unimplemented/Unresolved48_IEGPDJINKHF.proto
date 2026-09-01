@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_IEGPDJINKHF {
+	string field_3 = 3;
+	string field_5 = 5;
+	string field_7 = 7;
+	string field_11 = 11;
+	string field_13 = 13;
+	string field_14 = 14;
+	string field_15 = 15;
+}

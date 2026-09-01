@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_EFBBLDDFAAL {
+	UNRESOLVED48__E_F_B_B_L_D_D_F_A_A_L_VALUE_0_1 = 0;
+}

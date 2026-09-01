@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FFJLBMEIJHP {
+	JGGIANLPMLI field_7 = 7;
+	repeated uint32 field_8 = 8;
+	enum JGGIANLPMLI {
+		JGGIANLPMLI_TYPE_NONE = 0;
+		JGGIANLPMLI_TYPE_PACK = 1;
+		JGGIANLPMLI_TYPE_EVENT = 2;
+	}
+}

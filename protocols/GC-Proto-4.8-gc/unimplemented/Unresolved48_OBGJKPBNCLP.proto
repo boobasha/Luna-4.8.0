@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+import "Unresolved48_LLPHFKAABIC.proto";
+message Unresolved48_OBGJKPBNCLP {
+	oneof choice_1 {
+		uint32 furniture_suite_id = 83;
+		uint32 slot_id = 1198;
+	}
+	repeated Unresolved48_LIIBENDPBIH field_1 = 1;
+	repeated Unresolved48_LLPHFKAABIC field_5 = 5;
+	uint32 field_8 = 8;
+	string field_9 = 9;
+}

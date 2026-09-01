@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_DEJICILEGJD {
+	KCHCEHCLEKA field_14 = 14;
+	string field_15 = 15;
+	enum KCHCEHCLEKA {
+		KCHCEHCLEKA_LUA_OPTION_NONE = 0;
+		KCHCEHCLEKA_LUA_OPTION_PLAYER_INPUT = 1;
+	}
+}

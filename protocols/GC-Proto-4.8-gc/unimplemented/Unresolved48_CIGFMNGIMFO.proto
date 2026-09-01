@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_OMFGOHGKOOC.proto";
+message Unresolved48_CIGFMNGIMFO {
+	IMKKKJEACBH field_4 = 4;
+	Unresolved48_OMFGOHGKOOC field_6 = 6;
+	Unresolved48_OMFGOHGKOOC field_12 = 12;
+	enum IMKKKJEACBH {
+		IMKKKJEACBH_ADD = 0;
+		IMKKKJEACBH_MOD = 1;
+		IMKKKJEACBH_DEL = 2;
+		IMKKKJEACBH_GET = 3;
+	}
+}

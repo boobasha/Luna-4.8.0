@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PAOJGCOGMHI.proto";
+message Unresolved48_FCFHICFKFMM {
+	uint32 field_2 = 2;
+	uint32 field_4 = 4;
+	bool field_8 = 8;
+	Unresolved48_PAOJGCOGMHI field_9 = 9;
+}

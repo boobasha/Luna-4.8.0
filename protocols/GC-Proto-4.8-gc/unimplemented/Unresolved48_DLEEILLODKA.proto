@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_DLEEILLODKA {
+	LNLDKBGBONK field_2 = 2;
+	uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_12 = 12;
+	enum LNLDKBGBONK {
+		LNLDKBGBONK_INVALID = 0;
+		LNLDKBGBONK_IN_PROGRESS = 1;
+		LNLDKBGBONK_COMPLETE = 2;
+		LNLDKBGBONK_REWARD_TAKEN = 3;
+	}
+}

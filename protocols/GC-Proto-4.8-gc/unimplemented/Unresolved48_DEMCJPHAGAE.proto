@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_DEMCJPHAGAE {
+	bool field_7 = 7;
+	int32 retcode = 8;
+	bool field_10 = 10;
+}

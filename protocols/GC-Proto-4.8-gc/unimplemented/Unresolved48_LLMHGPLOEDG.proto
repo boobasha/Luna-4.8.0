@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FEOHOBNAAMA.proto";
+message Unresolved48_LLMHGPLOEDG {
+	uint32 field_2 = 2;
+	bool field_3 = 3;
+	bool field_4 = 4;
+	uint32 field_7 = 7;
+	fixed32 field_8 = 8;
+	uint32 field_10 = 10;
+	repeated Unresolved48_FEOHOBNAAMA field_11 = 11;
+	fixed32 field_12 = 12;
+}

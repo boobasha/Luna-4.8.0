@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FFBHNKAEHEO.proto";
+message GetSceneAreaRsp {
+	repeated uint32 field_3 = 3;
+	uint32 scene_id = 7;
+	int32 retcode = 10;
+	repeated Unresolved48_FFBHNKAEHEO field_12 = 12;
+}

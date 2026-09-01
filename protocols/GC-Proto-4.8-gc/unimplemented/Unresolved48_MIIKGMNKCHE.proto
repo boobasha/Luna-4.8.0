@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HDGICLBFHID.proto";
+message Unresolved48_MIIKGMNKCHE {
+	int32 retcode = 5;
+	Unresolved48_HDGICLBFHID field_7 = 7;
+	int32 field_9 = 9;
+}

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JMFOHCEPOFM.proto";
+import "Unresolved48_LKGGIGIDAJK.proto";
+import "Unresolved48_NFNHMNNEMLC.proto";
+message Unresolved48_CCENMECBJBO {
+	oneof choice_1 {
+		Unresolved48_LKGGIGIDAJK ugc_team_info = 970;
+	}
+	map<uint32, Unresolved48_NFNHMNNEMLC> field_6 = 6;
+	uint32 field_7 = 7;
+	uint32 dungeon_id = 8;
+	repeated uint32 field_12 = 12;
+	repeated Unresolved48_JMFOHCEPOFM field_14 = 14;
+}

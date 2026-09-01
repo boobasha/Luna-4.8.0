@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KMBICMGGHNI.proto";
+import "Unresolved48_NJBGIDHBNPO.proto";
+message Unresolved48_JMFOHCEPOFM {
+	oneof choice_1 {
+		Unresolved48_NJBGIDHBNPO ugc_avatar_info = 1423;
+	}
+	uint32 field_4 = 4;
+	Unresolved48_KMBICMGGHNI field_5 = 5;
+}

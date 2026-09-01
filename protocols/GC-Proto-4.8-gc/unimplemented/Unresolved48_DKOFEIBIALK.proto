@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BIEOOGLOMGB.proto";
+import "Unresolved48_KIEFGKFCLBF.proto";
+message Unresolved48_DKOFEIBIALK {
+	oneof choice_1 {
+		uint32 gadget_id = 3;
+		uint32 monster_id = 14;
+	}
+	Unresolved48_KIEFGKFCLBF field_1 = 1;
+	uint32 field_4 = 4;
+	uint32 field_6 = 6;
+	Unresolved48_BIEOOGLOMGB field_11 = 11;
+}

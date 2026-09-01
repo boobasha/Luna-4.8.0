@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IBPICPEPGHF.proto";
+message Unresolved48_CHOBNDDHOHD {
+	uint32 field_4 = 4;
+	repeated Unresolved48_IBPICPEPGHF field_7 = 7;
+	int32 retcode = 11;
+}

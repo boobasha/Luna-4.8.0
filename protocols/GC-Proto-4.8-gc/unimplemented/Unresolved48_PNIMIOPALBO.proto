@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BAEKAMGABIP.proto";
+import "Unresolved48_MCFKOCINHNA.proto";
+message Unresolved48_PNIMIOPALBO {
+	oneof choice_1 {
+		Unresolved48_MCFKOCINHNA shape_box = 2;
+		Unresolved48_BAEKAMGABIP shape_sphere = 9;
+	}
+	int32 field_1 = 1;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	float field_7 = 7;
+	int32 field_8 = 8;
+	int32 field_10 = 10;
+	uint32 field_13 = 13;
+}

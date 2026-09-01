@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_KEBMLGICFFP.proto";
+message Unresolved48_IKLNEKGFEIJ {
+	oneof choice_1 {
+		float velocity = 11;
+		float time = 12;
+	}
+	oneof choice_2 {
+		Unresolved48_BNLPFBMPCMG rotation = 21;
+		Unresolved48_KEBMLGICFFP rotation_speed = 22;
+		Unresolved48_KEBMLGICFFP axis_speed = 23;
+	}
+	Unresolved48_BNLPFBMPCMG field_1 = 1;
+	float field_2 = 2;
+	bool field_3 = 3;
+}

@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IALCAEJELHA.proto";
+import "Unresolved48_IJJBLDJDCMD.proto";
+import "Unresolved48_NLPDJHNLHEF.proto";
+message PlayerEnterSceneInfoNotify {
+	repeated Unresolved48_IALCAEJELHA field_2 = 2;
+	Unresolved48_NLPDJHNLHEF field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 enter_scene_token = 8;
+	Unresolved48_IJJBLDJDCMD field_10 = 10;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KPBAKAJLIEA.proto";
+message Unresolved48_GDPAKMPONNF {
+	uint32 field_2 = 2;
+	Unresolved48_KPBAKAJLIEA field_11 = 11;
+}

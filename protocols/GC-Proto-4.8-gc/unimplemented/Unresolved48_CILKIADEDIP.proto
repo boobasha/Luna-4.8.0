@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_CILKIADEDIP {
+	UNRESOLVED48__C_I_L_K_I_A_D_E_D_I_P_VALUE_0_1 = 0;
+	UNRESOLVED48__C_I_L_K_I_A_D_E_D_I_P_VALUE_1_2 = 1;
+	UNRESOLVED48__C_I_L_K_I_A_D_E_D_I_P_VALUE_2_3 = 2;
+	UNRESOLVED48__C_I_L_K_I_A_D_E_D_I_P_VALUE_3_4 = 3;
+	UNRESOLVED48__C_I_L_K_I_A_D_E_D_I_P_VALUE_4_5 = 4;
+}

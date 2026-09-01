@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "description": "Native 4.8 names verified by the local 4.8 client/server traffic. The raw Obfuscated.proto remains the wire authority.",
+  "commands": [
+    { "id": 27522, "name": "PlayerLoginRsp", "evidence": "same_version_legacy_exact" },
+    { "id": 1922, "name": "PingReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 2166, "name": "EnterSceneReadyReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 2382, "name": "PathfindingEnterSceneReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 2596, "name": "PostEnterSceneRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 3164, "name": "EnterSceneDoneReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 3286, "name": "EnterSceneReadyRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 3388, "name": "SetPlayerNameRsp", "evidence": "same_version_wire_verified" },
+    { "id": 4049, "name": "SceneInitFinishRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 4092, "name": "PlayerPropNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 4210, "name": "GetPlayerTokenReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 4684, "name": "PlayerEnterSceneNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 5123, "name": "AvatarDataNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 6147, "name": "PathfindingEnterSceneRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 6348, "name": "SetPlayerNameReq", "evidence": "same_version_wire_verified" },
+    { "id": 6796, "name": "GetPlayerTokenRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 7333, "name": "ServerTimeNotify", "evidence": "same_version_legacy_verified" },
+    { "id": 8002, "name": "EnterSceneDoneRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 8529, "name": "GetScenePointRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 9286, "name": "PlayerLoginReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 21014, "name": "SceneEntityAppearNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 22819, "name": "GetPlayerSocialDetailReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 22854, "name": "SceneInitFinishReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 25078, "name": "PostEnterSceneReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 26637, "name": "PingRsp", "evidence": "live_verified_2026-08-08" },
+    { "id": 26955, "name": "PlayerDataNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 27195, "name": "PlayerEnterSceneInfoNotify", "evidence": "same_version_legacy_verified" },
+    { "id": 27728, "name": "StoreWeightLimitNotify", "evidence": "live_verified_2026-08-08" },
+    { "id": 28165, "name": "GetScenePointReq", "evidence": "live_verified_2026-08-08" },
+    { "id": 29164, "name": "SceneTeamUpdateNotify", "evidence": "live_verified_2026-08-08" }
+  ],
+  "adjacent_commands": [
+    {
+      "id": 21255,
+      "name": "OpenStateUpdateNotify",
+      "evidence": "adjacent_5.0_shape_and_native_direction",
+      "reason": "The native 4.8 message is S2C and has the same map<uint32,uint32> field 11 shape as 5.0, but no same-version semantic symbol names it."
+    },
+    {
+      "id": 21451,
+      "name": "OpenStateChangeNotify",
+      "evidence": "adjacent_4.7_5.0_structural_agreement",
+      "reason": "The native 4.8 map field 7 agrees structurally with adjacent versions; this is adjacent evidence, not a same-version confirmation."
+    }
+  ],
+  "unbound_commands": [
+    {
+      "id": 1771,
+      "name": "GetPlayerSocialDetailRsp",
+      "evidence": "live_verified_2026-08-08",
+      "reason": "The client dump has no CmdId 1771 annotation, so its message definition is not yet safely identifiable."
+    }
+  ]
+}

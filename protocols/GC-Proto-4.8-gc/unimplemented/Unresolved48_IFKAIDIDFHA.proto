@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NIGDOAAPGEM.proto";
+import "Unresolved48_PLABAFFMIEI.proto";
+message Unresolved48_IFKAIDIDFHA {
+	repeated Unresolved48_NIGDOAAPGEM field_3 = 3;
+	uint32 field_5 = 5;
+	int32 field_7 = 7;
+	repeated Unresolved48_PLABAFFMIEI field_8 = 8;
+}

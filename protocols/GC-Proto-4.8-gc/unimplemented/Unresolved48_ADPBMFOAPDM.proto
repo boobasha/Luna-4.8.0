@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AHKMPALHACE.proto";
+message Unresolved48_ADPBMFOAPDM {
+	repeated uint32 field_11 = 11;
+	repeated uint32 field_13 = 13;
+	Unresolved48_AHKMPALHACE field_15 = 15;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BFDCAOAPEAE.proto";
+import "Unresolved48_MEIMCOMEDDK.proto";
+import "Unresolved48_PNNNFNOGIDB.proto";
+message Unresolved48_EDDCHGALGMJ {
+	repeated Unresolved48_MEIMCOMEDDK field_1 = 1;
+	repeated Unresolved48_BFDCAOAPEAE field_6 = 6;
+	int32 retcode = 8;
+	Unresolved48_PNNNFNOGIDB field_12 = 12;
+}

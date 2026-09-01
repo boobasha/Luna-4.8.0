@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LPAIACMEHDL.proto";
+message Unresolved48_COBPHCNKDIN {
+	uint32 field_2 = 2;
+	Unresolved48_LPAIACMEHDL field_7 = 7;
+}

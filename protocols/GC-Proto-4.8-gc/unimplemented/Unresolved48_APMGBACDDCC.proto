@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_COOCKAIACIA.proto";
+import "Unresolved48_KIGHKMNMCAH.proto";
+message Unresolved48_APMGBACDDCC {
+	uint32 field_1 = 1;
+	repeated Unresolved48_COOCKAIACIA field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	bool field_9 = 9;
+	bool field_10 = 10;
+	LDDNNLGIGMH field_11 = 11;
+	repeated uint32 field_12 = 12;
+	uint32 field_14 = 14;
+	repeated Unresolved48_KIGHKMNMCAH field_15 = 15;
+	enum LDDNNLGIGMH {
+		LDDNNLGIGMH_TIME_OUT = 0;
+		LDDNNLGIGMH_SETTLE_PLAY_END = 1;
+		LDDNNLGIGMH_SETTLE_PLAYER_QUIT = 2;
+	}
+}

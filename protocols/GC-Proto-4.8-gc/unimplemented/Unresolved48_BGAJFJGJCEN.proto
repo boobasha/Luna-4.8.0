@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CILKIADEDIP.proto";
+message Unresolved48_BGAJFJGJCEN {
+	uint32 field_3 = 3;
+	uint32 dungeon_id = 7;
+	Unresolved48_CILKIADEDIP field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_14 = 14;
+}

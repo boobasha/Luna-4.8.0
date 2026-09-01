@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HDNLPBIPCHM.proto";
+import "Unresolved48_HOHOFKAAPGC.proto";
+message Unresolved48_OBBNHAHNGAD {
+	uint32 field_1 = 1;
+	uint32 field_5 = 5;
+	repeated Unresolved48_HOHOFKAAPGC field_6 = 6;
+	uint32 field_8 = 8;
+	repeated uint32 field_9 = 9;
+	uint32 field_10 = 10;
+	Unresolved48_HDNLPBIPCHM field_11 = 11;
+	Unresolved48_HDNLPBIPCHM field_12 = 12;
+	uint64 field_13 = 13;
+	uint32 field_14 = 14;
+}

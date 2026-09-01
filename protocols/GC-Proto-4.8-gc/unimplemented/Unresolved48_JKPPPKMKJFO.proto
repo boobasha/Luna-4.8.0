@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CJAGKJINBGL.proto";
+import "Unresolved48_FEOOBIMCEBK.proto";
+import "Unresolved48_HFKINIONIKK.proto";
+import "Unresolved48_OMNDHKMPBCE.proto";
+message Unresolved48_JKPPPKMKJFO {
+	Unresolved48_OMNDHKMPBCE field_6 = 6;
+	Unresolved48_CJAGKJINBGL field_8 = 8;
+	Unresolved48_FEOOBIMCEBK field_10 = 10;
+	Unresolved48_HFKINIONIKK field_14 = 14;
+}

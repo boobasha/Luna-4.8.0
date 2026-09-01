@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_OMJAECCHMCE {
+	int32 field_1 = 1;
+	int32 field_2 = 2;
+	int32 field_3 = 3;
+}

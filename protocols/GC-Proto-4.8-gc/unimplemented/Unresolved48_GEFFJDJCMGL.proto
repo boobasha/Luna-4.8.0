@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_GEFFJDJCMGL {
+	uint32 uid = 1;
+	string field_2 = 2;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	bool field_10 = 10;
+}

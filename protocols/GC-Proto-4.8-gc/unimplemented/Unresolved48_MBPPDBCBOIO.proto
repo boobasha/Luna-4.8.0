@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BEJAOAHLDNF.proto";
+import "Unresolved48_FMBCBMELDHI.proto";
+import "Unresolved48_KCKCMFLOEPE.proto";
+message Unresolved48_MBPPDBCBOIO {
+	repeated Unresolved48_BEJAOAHLDNF field_3 = 3;
+	bool field_5 = 5;
+	Unresolved48_FMBCBMELDHI field_6 = 6;
+	Unresolved48_KCKCMFLOEPE field_8 = 8;
+	bool field_11 = 11;
+	bool field_12 = 12;
+}

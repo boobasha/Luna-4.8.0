@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_KPNBBGCBNND {
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_0_1 = 0;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_1_2 = 1;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_2_3 = 2;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_3_4 = 3;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_4_5 = 4;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_5_6 = 5;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_6_7 = 6;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_7_8 = 7;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_8_9 = 8;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_9_10 = 9;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_10_11 = 10;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_11_12 = 11;
+	UNRESOLVED48__K_P_N_B_B_G_C_B_N_N_D_VALUE_12_13 = 12;
+}

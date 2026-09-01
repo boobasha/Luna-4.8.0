@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BBHEEOOKMGI.proto";
+message Unresolved48_CJOIDFNIIOH {
+	repeated Unresolved48_BBHEEOOKMGI field_5 = 5;
+	bool field_7 = 7;
+	string field_8 = 8;
+	uint32 field_11 = 11;
+	bool field_13 = 13;
+}

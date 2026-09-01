@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_GKNOGPMBDKH {
+	bool field_2 = 2;
+	uint32 field_3 = 3;
+	uint64 field_12 = 12;
+}

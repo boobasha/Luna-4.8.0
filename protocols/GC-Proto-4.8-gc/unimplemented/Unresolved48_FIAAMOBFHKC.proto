@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_FIAAMOBFHKC {
+	uint32 field_2 = 2;
+	float field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 entity_id = 6;
+	float field_7 = 7;
+	repeated uint32 field_11 = 11;
+	Unresolved48_BNLPFBMPCMG pos = 12;
+	Unresolved48_BNLPFBMPCMG field_15 = 15;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PAKENLFALKN.proto";
+message Unresolved48_JCANNJIPLLO {
+	Unresolved48_PAKENLFALKN field_3 = 3;
+	Unresolved48_PAKENLFALKN field_4 = 4;
+	Unresolved48_PAKENLFALKN field_6 = 6;
+	repeated Unresolved48_PAKENLFALKN field_7 = 7;
+	Unresolved48_PAKENLFALKN field_10 = 10;
+	Unresolved48_PAKENLFALKN field_13 = 13;
+}

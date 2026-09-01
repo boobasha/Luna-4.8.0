@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_LCPBBOKNIML {
+	string field_3 = 3;
+	uint32 field_4 = 4;
+	bool field_5 = 5;
+	uint32 field_7 = 7;
+	uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_11 = 11;
+	string field_13 = 13;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BAJCPNNCKMA.proto";
+message Unresolved48_KOGLONKFOBJ {
+	uint32 field_5 = 5;
+	repeated Unresolved48_BAJCPNNCKMA field_7 = 7;
+	bool field_9 = 9;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EPFAONGHOJG.proto";
+message Unresolved48_OKJICHLNIAM {
+	uint32 field_2 = 2;
+	uint32 entity_id = 13;
+	Unresolved48_EPFAONGHOJG field_14 = 14;
+}

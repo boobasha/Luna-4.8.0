@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_BKECHGNIHCE {
+	repeated GAAFILNMMLH field_6 = 6;
+	repeated int32 field_13 = 13;
+	int32 field_14 = 14;
+	enum GAAFILNMMLH {
+		GAAFILNMMLH_INNER = 0;
+		GAAFILNMMLH_TILE_BOUND = 1;
+		GAAFILNMMLH_TILE_BOUND_UNCONNECT = 2;
+		GAAFILNMMLH_TILE_BOUND_OVERIDE = 3;
+	}
+}

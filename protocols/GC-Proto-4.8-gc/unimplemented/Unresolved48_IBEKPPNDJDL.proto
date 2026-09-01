@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "SceneEntityInfo.proto";
+import "Unresolved48_HFKGFOHDILN.proto";
+message Unresolved48_IBEKPPNDJDL {
+	repeated SceneEntityInfo entity_list = 1;
+	Unresolved48_HFKGFOHDILN appear_type = 3;
+	uint32 param = 15;
+}

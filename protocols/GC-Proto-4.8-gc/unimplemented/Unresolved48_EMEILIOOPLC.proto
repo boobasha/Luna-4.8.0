@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AKIODEPFBNP.proto";
+message Unresolved48_EMEILIOOPLC {
+	uint32 field_4 = 4;
+	map<uint32, uint32> field_5 = 5;
+	map<uint32, uint32> field_7 = 7;
+	repeated uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	repeated Unresolved48_AKIODEPFBNP field_15 = 15;
+}

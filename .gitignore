@@ -1,0 +1,68 @@
+# Local project state and non-source assets
+/.vscode/
+/archives/
+/resources/
+/runtime/
+/docs/
+/1.jpg
+/AGENTS.md
+/MEMORY.md
+/4.8当前进展.md
+/完整情况.md
+/tools/injector/
+/client_patch/hk4e-patch-4.8/sdk_public_key.xml
+
+# Keep README files only; project notes stay local
+*.md
+!README.md
+!**/README.md
+
+# Build outputs and caches
+**/.gradle/
+**/.gradle-user-home/
+**/build/
+**/out/
+**/target/
+**/__pycache__/
+**/logs/
+**/cache/
+*.class
+*.pyc
+
+# Runtime configuration and credentials
+**/config.json
+**/config.toml
+!**/config.example.toml
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+*.der
+
+# Binary artifacts: this repository intentionally contains source only
+*.jar
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+*.bin
+*.luac
+*.zip
+*.7z
+*.rar
+
+# Generated client-patch distributions and server patch payloads
+client_patch/dist/
+server/*/patch/
+server/*/lib/
+
+# Editor and OS files
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp

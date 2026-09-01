@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LMECFLBDBLD.proto";
+message Unresolved48_HOKKBIKANDO {
+	uint32 field_5 = 5;
+	uint32 field_8 = 8;
+	repeated Unresolved48_LMECFLBDBLD field_13 = 13;
+}

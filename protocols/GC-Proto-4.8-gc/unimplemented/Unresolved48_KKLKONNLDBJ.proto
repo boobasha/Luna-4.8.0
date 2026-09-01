@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HLPHHKLKNNK.proto";
+message Unresolved48_KKLKONNLDBJ {
+	DMINEPHDKNA field_4 = 4;
+	uint32 target_uid = 12;
+	Unresolved48_HLPHHKLKNNK field_13 = 13;
+	enum DMINEPHDKNA {
+		DMINEPHDKNA_SUCC = 0;
+		DMINEPHDKNA_TARGET_SCENE_CANNOT_ENTER = 1;
+		DMINEPHDKNA_SELF_MP_UNAVAILABLE = 2;
+		DMINEPHDKNA_OTHER_DATA_VERSION_NOT_LATEST = 3;
+		DMINEPHDKNA_DATA_VERSION_NOT_LATEST = 4;
+	}
+}

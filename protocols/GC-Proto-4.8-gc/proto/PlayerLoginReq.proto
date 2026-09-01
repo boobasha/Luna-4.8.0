@@ -1,0 +1,60 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_GFJOCHCAGPE.proto";
+import "Unresolved48_IEGPDJINKHF.proto";
+message PlayerLoginReq {
+	string field_1 = 1;
+	uint32 field_2 = 2;
+	string field_3 = 3;
+	string field_4 = 4;
+	bool field_5 = 5;
+	string field_6 = 6;
+	uint32 field_7 = 7;
+	string field_8 = 8;
+	string field_9 = 9;
+	uint64 field_10 = 10;
+	uint32 field_11 = 11;
+	string field_12 = 12;
+	bool field_13 = 13;
+	uint32 target_uid = 14;
+	string field_15 = 15;
+	string field_246 = 246;
+	string field_256 = 256;
+	bytes field_267 = 267;
+	uint32 field_301 = 301;
+	string field_397 = 397;
+	string field_557 = 557;
+	string field_578 = 578;
+	uint32 field_656 = 656;
+	string field_762 = 762;
+	uint32 field_789 = 789;
+	string field_817 = 817;
+	string field_937 = 937;
+	uint32 field_947 = 947;
+	Unresolved48_GFJOCHCAGPE field_955 = 955;
+	string field_1066 = 1066;
+	uint32 field_1118 = 1118;
+	Unresolved48_IEGPDJINKHF field_1169 = 1169;
+	bytes field_1262 = 1262;
+	bytes field_1266 = 1266;
+	uint32 field_1298 = 1298;
+	string field_1307 = 1307;
+	string field_1328 = 1328;
+	uint32 field_1443 = 1443;
+	bool field_1586 = 1586;
+	string field_1651 = 1651;
+	uint32 field_1663 = 1663;
+	string field_1703 = 1703;
+	uint32 field_1722 = 1722;
+	uint32 field_1762 = 1762;
+	uint32 field_1792 = 1792;
+	string field_1803 = 1803;
+	uint32 field_1861 = 1861;
+	uint32 field_2011 = 2011;
+	uint32 field_2031 = 2031;
+}

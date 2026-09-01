@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BGCJEBNICLE.proto";
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_FFLGGAMNGDN.proto";
+import "Unresolved48_KCEHMIIIPCJ.proto";
+message Unresolved48_PJFLGCFCBDD {
+	Unresolved48_BGCJEBNICLE field_1 = 1;
+	uint32 field_2 = 2;
+	Unresolved48_BNLPFBMPCMG field_3 = 3;
+	uint32 field_4 = 4;
+	Unresolved48_KCEHMIIIPCJ field_5 = 5;
+	float field_6 = 6;
+	bool field_8 = 8;
+	uint32 field_9 = 9;
+	string field_10 = 10;
+	uint32 field_11 = 11;
+	int32 field_13 = 13;
+	Unresolved48_FFLGGAMNGDN field_14 = 14;
+	uint32 field_15 = 15;
+	uint32 field_144 = 144;
+	uint32 field_304 = 304;
+	uint32 field_441 = 441;
+	bool field_505 = 505;
+	uint32 field_566 = 566;
+	uint32 field_730 = 730;
+	uint32 field_1006 = 1006;
+	uint32 field_1070 = 1070;
+	uint32 field_1139 = 1139;
+	float field_1280 = 1280;
+	uint32 field_1314 = 1314;
+	uint32 field_1330 = 1330;
+	float field_1494 = 1494;
+	bool field_1665 = 1665;
+	bool field_1762 = 1762;
+	float field_1772 = 1772;
+	uint32 field_1937 = 1937;
+	float field_1970 = 1970;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_GHBMKEMIPDM.proto";
+message Unresolved48_FAAMENBPPMJ {
+	Unresolved48_GHBMKEMIPDM field_3 = 3;
+	Unresolved48_GHBMKEMIPDM field_4 = 4;
+}

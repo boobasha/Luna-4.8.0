@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_EALHFINDFHO {
+	oneof choice_1 {
+		IFBANBGCAPH system_hint = 275;
+		string text = 688;
+		uint32 icon = 768;
+	}
+	uint32 field_3 = 3;
+	uint32 field_9 = 9;
+	uint32 field_11 = 11;
+	bool field_13 = 13;
+	uint32 uid = 15;
+	// CmdId: - | MergeFrom: 0xD3DFFC0 | WriteTo: 0xD3DFE50
+	message IFBANBGCAPH {
+		uint32 field_7 = 7;
+	}
+}

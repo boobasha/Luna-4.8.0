@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_KEBMLGICFFP.proto";
+message Unresolved48_PJNAMBOPMMD {
+	Unresolved48_BNLPFBMPCMG field_3 = 3;
+	int32 field_9 = 9;
+	EBCKPKOIECL field_11 = 11;
+	Unresolved48_BNLPFBMPCMG field_12 = 12;
+	Unresolved48_KEBMLGICFFP field_15 = 15;
+	enum EBCKPKOIECL {
+		EBCKPKOIECL_OBSTACLE_SHAPE_CAPSULE = 0;
+		EBCKPKOIECL_OBSTACLE_SHAPE_BOX = 1;
+	}
+}

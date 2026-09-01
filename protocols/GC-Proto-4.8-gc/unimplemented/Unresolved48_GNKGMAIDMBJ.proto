@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_GNKGMAIDMBJ {
+	uint32 entity_id = 2;
+	uint32 field_6 = 6;
+	enum MEJEPBIMKEF {
+		MEJEPBIMKEF_PROJECTOR_OP_NONE = 0;
+		MEJEPBIMKEF_PROJECTOR_OP_CREATE = 1;
+		MEJEPBIMKEF_PROJECTOR_OP_DESTROY = 2;
+	}
+}

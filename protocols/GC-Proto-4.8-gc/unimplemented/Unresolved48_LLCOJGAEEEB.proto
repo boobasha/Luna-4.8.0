@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CCCAPDDIJAO.proto";
+message Unresolved48_LLCOJGAEEEB {
+	repeated uint32 field_2 = 2;
+	int32 retcode = 11;
+	repeated Unresolved48_CCCAPDDIJAO field_13 = 13;
+}

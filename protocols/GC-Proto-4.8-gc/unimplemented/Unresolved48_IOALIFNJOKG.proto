@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KAPNCADNHID.proto";
+message Unresolved48_IOALIFNJOKG {
+	repeated Unresolved48_KAPNCADNHID field_7 = 7;
+	repeated Unresolved48_KAPNCADNHID field_10 = 10;
+	repeated Unresolved48_KAPNCADNHID field_13 = 13;
+}

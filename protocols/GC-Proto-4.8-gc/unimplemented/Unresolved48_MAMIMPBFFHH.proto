@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_LDFFOPGOMFI.proto";
+import "Unresolved48_OMJAECCHMCE.proto";
+message Unresolved48_MAMIMPBFFHH {
+	int32 field_1 = 1;
+	repeated Unresolved48_BNLPFBMPCMG field_2 = 2;
+	Unresolved48_OMJAECCHMCE field_4 = 4;
+	Unresolved48_OMJAECCHMCE field_5 = 5;
+	Unresolved48_BNLPFBMPCMG field_6 = 6;
+	uint32 scene_id = 8;
+	GIKFNGICLGD field_10 = 10;
+	Unresolved48_LDFFOPGOMFI field_12 = 12;
+	enum GIKFNGICLGD {
+		GIKFNGICLGD_OPTION_NONE = 0;
+		GIKFNGICLGD_OPTION_NORMAL = 1;
+		GIKFNGICLGD_OPTION_FIRST_CAN_GO = 2;
+	}
+}

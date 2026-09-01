@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_PHNIFBIFELG {
+	FEKJBNNNMFJ field_4 = 4;
+	int32 retcode = 5;
+	int32 field_10 = 10;
+	repeated int64 field_11 = 11;
+	repeated int32 level = 12;
+	repeated Unresolved48_BNLPFBMPCMG field_14 = 14;
+	enum FEKJBNNNMFJ {
+		FEKJBNNNMFJ_STATUS_FAIL = 0;
+		FEKJBNNNMFJ_STATUS_SUCC = 1;
+		FEKJBNNNMFJ_STATUS_PARTIAL = 2;
+	}
+}

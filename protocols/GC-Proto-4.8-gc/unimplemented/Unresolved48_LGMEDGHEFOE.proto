@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_LGMEDGHEFOE {
+	uint32 field_1 = 1;
+	uint32 entity_id = 14;
+	uint32 field_15 = 15;
+}

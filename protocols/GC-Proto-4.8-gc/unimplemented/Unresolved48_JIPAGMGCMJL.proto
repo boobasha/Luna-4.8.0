@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ECIIHHMGKLG.proto";
+import "Unresolved48_IHOMGAICADN.proto";
+message Unresolved48_JIPAGMGCMJL {
+	oneof choice_1 {
+		Unresolved48_ECIIHHMGKLG order_info = 11;
+		Unresolved48_IHOMGAICADN exam_info = 12;
+	}
+	repeated uint32 field_3 = 3;
+}

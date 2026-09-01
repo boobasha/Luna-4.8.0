@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HMBHHCHGEPF.proto";
+message Unresolved48_CDPCHINABOJ {
+	string field_3 = 3;
+	Unresolved48_HMBHHCHGEPF field_10 = 10;
+	map<uint32, uint32> field_11 = 11;
+	uint32 uid = 12;
+}

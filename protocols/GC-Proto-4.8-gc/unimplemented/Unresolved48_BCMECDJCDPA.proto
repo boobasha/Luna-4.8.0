@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_BCMECDJCDPA {
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint64 field_6 = 6;
+	uint32 field_11 = 11;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+	uint64 field_21 = 21;
+	uint32 field_22 = 22;
+	map<uint32, uint32> field_23 = 23;
+	uint32 field_24 = 24;
+	uint32 field_31 = 31;
+	uint32 field_32 = 32;
+	map<uint32, uint32> field_33 = 33;
+	bool field_34 = 34;
+	uint32 field_35 = 35;
+}

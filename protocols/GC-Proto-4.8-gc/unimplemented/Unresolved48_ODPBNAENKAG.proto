@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_ODPBNAENKAG {
+	AGBBKPFONNL field_14 = 14;
+	enum AGBBKPFONNL {
+		AGBBKPFONNL_REASON_NONE = 0;
+		AGBBKPFONNL_REASON_GAME_MAX = 1;
+		AGBBKPFONNL_REASON_CLIENT_VERSION_NOT_LASTEST = 2;
+		AGBBKPFONNL_REASON_RESOURCE_NOT_COMPLETE = 3;
+		AGBBKPFONNL_REASON_TIMEOUT = 4;
+		AGBBKPFONNL_REASON_OPPONENT_CLIENT_VERSION_NOT_LASTEST = 5;
+	}
+}

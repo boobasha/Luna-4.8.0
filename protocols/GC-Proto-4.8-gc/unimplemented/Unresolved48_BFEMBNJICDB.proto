@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_COOCKAIACIA.proto";
+message Unresolved48_BFEMBNJICDB {
+	repeated Unresolved48_COOCKAIACIA field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_7 = 7;
+	bool field_10 = 10;
+	bool field_13 = 13;
+	uint32 field_14 = 14;
+	uint32 field_15 = 15;
+}

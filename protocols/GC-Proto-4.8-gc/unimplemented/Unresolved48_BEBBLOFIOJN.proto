@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_BEBBLOFIOJN {
+	DLIEJHEPPOE field_3 = 3;
+	uint32 entity_id = 5;
+	enum DLIEJHEPPOE {
+		DLIEJHEPPOE_OP_NONE = 0;
+		DLIEJHEPPOE_OP_ACTIVATE = 1;
+		DLIEJHEPPOE_OP_DEACTIVATE = 2;
+	}
+}

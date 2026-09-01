@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KMMKPLGFOHJ.proto";
+message Unresolved48_KGBDDFHLOBM {
+	Unresolved48_KMMKPLGFOHJ field_1 = 1;
+	bool field_8 = 8;
+}

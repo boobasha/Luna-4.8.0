@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HAAMJLNHBIF.proto";
+import "Unresolved48_IBPBALMACFO.proto";
+message Unresolved48_GJLFFFCCDDN {
+	int32 retcode = 5;
+	repeated Unresolved48_HAAMJLNHBIF field_8 = 8;
+	Unresolved48_IBPBALMACFO field_9 = 9;
+}

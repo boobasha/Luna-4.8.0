@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_LONFLEJOAPL {
+	repeated uint32 field_1 = 1;
+	JNGDIFFOGLG field_11 = 11;
+	enum JNGDIFFOGLG {
+		JNGDIFFOGLG_NONE = 0;
+		JNGDIFFOGLG_PACK = 1;
+		JNGDIFFOGLG_PLANT = 2;
+	}
+}

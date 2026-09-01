@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MOGPEEAHOFG.proto";
+import "Unresolved48_PGHDBJAGNNC.proto";
+message Unresolved48_HJPOHMCBBIM {
+	string field_6 = 6;
+	Unresolved48_PGHDBJAGNNC field_10 = 10;
+	uint32 target_uid = 11;
+	uint32 field_12 = 12;
+	string field_13 = 13;
+	Unresolved48_MOGPEEAHOFG field_15 = 15;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_GMEIBPHEOLF {
+	int32 retcode = 8;
+	bool field_9 = 9;
+	uint32 uid = 10;
+	string field_14 = 14;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PCNADKBPLMF.proto";
+message Unresolved48_DHBNPNGLODL {
+	uint32 level = 2;
+	uint32 field_4 = 4;
+	Unresolved48_PCNADKBPLMF field_10 = 10;
+	uint32 field_14 = 14;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_HMAGMEIBDKK {
+	LKOJMDINODJ field_15 = 15;
+	enum LKOJMDINODJ {
+		LKOJMDINODJ_GCG_HINT_NONE = 0;
+		LKOJMDINODJ_GCG_HINT_GAME_NOT_FOUND = 1;
+	}
+}

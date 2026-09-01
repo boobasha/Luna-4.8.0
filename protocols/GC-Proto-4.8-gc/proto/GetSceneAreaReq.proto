@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message GetSceneAreaReq {
+	uint32 belong_uid = 8;
+	uint32 scene_id = 13;
+}

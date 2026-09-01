@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MMGIOAJHOOM.proto";
+import "Unresolved48_NDEFLDLOLOP.proto";
+message Unresolved48_FNKNFIGDKGJ {
+	oneof choice_1 {
+		Unresolved48_NDEFLDLOLOP reliquary = 2;
+		Unresolved48_MMGIOAJHOOM weapon = 3;
+	}
+	uint32 field_1 = 1;
+}

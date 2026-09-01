@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FKDNBCIMNIC {
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	repeated AMILGOICGJL field_10 = 10;
+	repeated uint32 field_15 = 15;
+	// CmdId: - | MergeFrom: 0xA887130 | WriteTo: 0xA886D30
+	message AMILGOICGJL {
+		oneof choice_1 {
+			uint32 mist_trial_avatar_id = 3;
+			uint64 formal_avatar_guid = 4;
+		}
+	}
+}

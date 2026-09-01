@@ -1,0 +1,125 @@
+{
+  "inputs": {
+    "proto_4_8": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\client-4.8\\Obfuscated.proto",
+    "proto_6_6_obfuscated": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\gc-proto-4.7\\obfuscated.proto",
+    "proto_6_6_deobfuscated": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\gc-proto-4.7\\deobf.proto",
+    "translations": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\gc-proto-4.7\\nameTranslation.txt"
+  },
+  "definition_counts": {
+    "4_8_total": 4600,
+    "4_8_commands": 3019,
+    "6_6_obfuscated_total": 4537,
+    "6_6_obfuscated_commands": 2991,
+    "6_6_deobfuscated_total": 4536,
+    "name_translations": 0
+  },
+  "mapping_counts": {
+    "direct_name": 0,
+    "deep_unique": 194,
+    "shallow_unique": 52,
+    "ambiguous": 1921,
+    "unmatched": 2433
+  },
+  "semantic_resolution_6_6": {
+    "translation_file": 0,
+    "same_name": 4003,
+    "unique_cmdid": 258,
+    "unresolved": 276
+  },
+  "command_mapping_counts": {
+    "direct_name": 0,
+    "deep_unique": 68,
+    "shallow_unique": 36,
+    "ambiguous": 1455,
+    "unmatched": 1460
+  },
+  "notes": [
+    "deep_unique is reciprocal-unique after six rounds of referenced-type structure",
+    "shallow_unique is reciprocal-unique by field numbers/cardinality/type classes",
+    "ambiguous rows are never auto-selected",
+    "this report is evidence for review, not a generated protocol authority"
+  ],
+  "legacy_validation": {
+    "legacy_input": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\legacy-4.8\\deobf.proto",
+    "legacy_definition_count": 4600,
+    "legacy_command_count": 3019,
+    "validation_counts": {
+      "exact": 4598,
+      "deep_unique": 1,
+      "ambiguous": 1,
+      "mismatch": 0
+    },
+    "semantic_crosscheck_counts": {
+      "no_semantic_name": 4552,
+      "6.6_only": 13,
+      "legacy_only": 35
+    },
+    "critical_row_count": 28,
+    "critical_category_counts": {
+      "login": 4,
+      "scene": 17,
+      "map": 5,
+      "teleport": 1,
+      "inventory": 1,
+      "team": 2,
+      "interaction": 0,
+      "stamina": 0
+    },
+    "critical_evidence_counts": {
+      "login": {
+        "legacy_named": 4,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "scene": {
+        "legacy_named": 17,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "map": {
+        "legacy_named": 5,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "teleport": {
+        "legacy_named": 1,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "inventory": {
+        "legacy_named": 1,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "team": {
+        "legacy_named": 2,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "interaction": {
+        "legacy_named": 0,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      },
+      "stamina": {
+        "legacy_named": 0,
+        "6_6_candidate_only": 0,
+        "semantic_agree": 0,
+        "semantic_conflict": 0
+      }
+    },
+    "notes": [
+      "legacy deobf is validation evidence only, never production authority",
+      "exact requires a unique same CmdId plus equal shallow structure, or same-name equal structure for non-command definitions",
+      "deep_unique is reciprocal-unique structural matching for definitions without CmdId",
+      "mismatch includes missing candidates and same-CmdId structure differences"
+    ]
+  }
+}

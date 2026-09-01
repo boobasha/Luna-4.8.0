@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IEGABGILLFG.proto";
+import "Unresolved48_JPPICOGFFPB.proto";
+message Unresolved48_GOMGIMBCNGO {
+	oneof choice_1 {
+		Unresolved48_JPPICOGFFPB music_info = 5;
+	}
+	Unresolved48_IEGABGILLFG field_7 = 7;
+	int32 retcode = 11;
+}

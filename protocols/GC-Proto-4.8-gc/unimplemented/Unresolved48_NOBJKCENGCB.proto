@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_ILMNGIKBBFG.proto";
+message Unresolved48_NOBJKCENGCB {
+	uint32 field_3 = 3;
+	repeated Unresolved48_ILMNGIKBBFG field_8 = 8;
+}

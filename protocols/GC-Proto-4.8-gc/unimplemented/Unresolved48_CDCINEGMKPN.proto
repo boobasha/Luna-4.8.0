@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IPBMJMOGKMN.proto";
+message Unresolved48_CDCINEGMKPN {
+	int32 retcode = 3;
+	Unresolved48_IPBMJMOGKMN field_7 = 7;
+}

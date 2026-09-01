@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EJMKNHDPOLE.proto";
+message ClientAbilityInitFinishNotify {
+	repeated Unresolved48_EJMKNHDPOLE field_1 = 1;
+	uint32 entity_id = 3;
+}

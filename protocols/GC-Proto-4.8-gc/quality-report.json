@@ -1,0 +1,81 @@
+{
+  "wire_authority": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\client-4.8\\Obfuscated.proto",
+  "adjacent_reference_evidence": {
+    "4.7": {
+      "old_directory": "D:\\desktop\\LunaGC_4.8_work_old\\gcproto_4.7\\GC-Proto-4.7-gc-fix",
+      "bundled_directory": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\gc-proto-4.7",
+      "files": {
+        "obfuscated.proto": {
+          "old_sha256": "cfdce2632616d1784dffd3d057a532eab5038f1ecf343cd3156163fb317c9dac",
+          "bundled_sha256": "cfdce2632616d1784dffd3d057a532eab5038f1ecf343cd3156163fb317c9dac",
+          "identical": true
+        },
+        "deobf.proto": {
+          "old_sha256": "d65a1ee455eaa52ebbe146df0788e66e3778fa7f27e980575d4c4ce333cc836e",
+          "bundled_sha256": "d65a1ee455eaa52ebbe146df0788e66e3778fa7f27e980575d4c4ce333cc836e",
+          "identical": true
+        }
+      },
+      "role": "adjacent naming evidence only; never 4.8 wire authority"
+    },
+    "5.0": {
+      "old_directory": "D:\\desktop\\LunaGC_4.8_work_old\\gcproto_5.0\\GC-Proto-5.0-gc-fix",
+      "bundled_directory": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\reference-inputs\\gc-proto-5.0",
+      "files": {
+        "obfuscated.proto": {
+          "old_sha256": "e75d64ab93307544a95a0b1120e524dd4bcc2de5d451ed68dea946d0c03d3425",
+          "bundled_sha256": "e75d64ab93307544a95a0b1120e524dd4bcc2de5d451ed68dea946d0c03d3425",
+          "identical": true
+        },
+        "deobf.proto": {
+          "old_sha256": "e7a9caf142f6f6c4e355a89e641c4f520e453ca7eb5369f9cbfa0c845704ce2a",
+          "bundled_sha256": "e7a9caf142f6f6c4e355a89e641c4f520e453ca7eb5369f9cbfa0c845704ce2a",
+          "identical": true
+        }
+      },
+      "role": "adjacent naming evidence only; never 4.8 wire authority"
+    }
+  },
+  "directory": "D:\\desktop\\LunaGC_4.8_work_new\\protocols\\GC-Proto-4.8-gc",
+  "definitions": 4600,
+  "messages": 4444,
+  "enums": 156,
+  "commands": 3019,
+  "definition_confidence": {
+    "adjacent_evidence": 2,
+    "confirmed_live": 25,
+    "confirmed_same_version": 5,
+    "same_version_deep_unique": 1,
+    "same_version_exact": 13,
+    "unresolved": 4554
+  },
+  "command_confidence": {
+    "adjacent_evidence": 2,
+    "confirmed_live": 25,
+    "confirmed_same_version": 5,
+    "same_version_exact": 13,
+    "unresolved": 2974
+  },
+  "fields": {
+    "total": 12812,
+    "semantic": 2313,
+    "placeholder": 10499
+  },
+  "enum_values": {
+    "total": 2794,
+    "semantic": 241,
+    "placeholder": 2553
+  },
+  "oneofs": {
+    "total": 88,
+    "semantic": 0,
+    "placeholder": 88
+  },
+  "split_proto_files": 4600,
+  "reproducible": null,
+  "protoc": {
+    "status": "unavailable",
+    "reason": "protoc not found on PATH"
+  },
+  "errors": []
+}

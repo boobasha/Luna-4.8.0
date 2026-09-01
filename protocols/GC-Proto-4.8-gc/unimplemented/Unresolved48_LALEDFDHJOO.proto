@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HOEIGPEIPAB.proto";
+message Unresolved48_LALEDFDHJOO {
+	Unresolved48_HOEIGPEIPAB field_8 = 8;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JBINCECMHDG.proto";
+message Unresolved48_KNILDPJLFDK {
+	Unresolved48_JBINCECMHDG field_6 = 6;
+	uint32 field_10 = 10;
+	uint32 field_14 = 14;
+}

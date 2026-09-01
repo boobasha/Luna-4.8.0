@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AMDBOKHCMDB.proto";
+message Unresolved48_LONILAJLADK {
+	ENGALDIDPOH GFCHHMDJFKG = 2;
+	uint32 BDIHEINJNBK = 3;
+	Unresolved48_AMDBOKHCMDB field_7 = 7;
+	DLBPDFIPGMA field_15 = 15;
+	// CmdId: - | MergeFrom: 0xB684760 | WriteTo: 0xB684520
+	message ENGALDIDPOH {
+		uint32 field_3 = 3;
+		bool field_5 = 8;
+	}
+	// CmdId: - | MergeFrom: 0xC5248B0 | WriteTo: 0xC524660
+	message DLBPDFIPGMA {
+		uint32 field_2 = 2;
+		bool field_5 = 5;
+	}
+}

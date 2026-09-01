@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_HIADGOJILIO {
+	BDKHFJOIKOK field_1 = 1;
+	string field_2 = 2;
+	bool field_3 = 3;
+	uint32 target_uid = 7;
+	enum BDKHFJOIKOK {
+		BDKHFJOIKOK_PLAYER_JUDGE = 0;
+		BDKHFJOIKOK_PLAYER_ENTER_OPTION_REFUSE = 1;
+		BDKHFJOIKOK_PLAYER_ENTER_OPTION_DIRECT = 2;
+		BDKHFJOIKOK_SYSTEM_JUDGE = 3;
+		BDKHFJOIKOK_HOST_IN_MATCH = 4;
+		BDKHFJOIKOK_PS_PLAYER_NOT_ACCEPT_OTHERS = 5;
+		BDKHFJOIKOK_OPEN_STATE_NOT_OPEN = 6;
+		BDKHFJOIKOK_HOST_IN_EDIT_MODE = 7;
+		BDKHFJOIKOK_PRIOR_CHECK = 8;
+	}
+}

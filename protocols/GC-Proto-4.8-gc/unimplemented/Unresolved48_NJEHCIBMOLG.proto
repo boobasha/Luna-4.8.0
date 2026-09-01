@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MHDCKJBICMI.proto";
+message Unresolved48_NJEHCIBMOLG {
+	bool field_1 = 1;
+	repeated bool field_2 = 2;
+	uint32 field_3 = 3;
+	bool field_4 = 4;
+	uint32 field_5 = 5;
+	repeated Unresolved48_MHDCKJBICMI field_7 = 7;
+	uint32 field_11 = 11;
+	repeated Unresolved48_MHDCKJBICMI field_14 = 14;
+}

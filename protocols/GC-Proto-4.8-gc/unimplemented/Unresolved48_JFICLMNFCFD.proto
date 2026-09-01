@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HNANEFAFGCL.proto";
+import "Unresolved48_IBPAMCAIGKB.proto";
+message Unresolved48_JFICLMNFCFD {
+	uint32 field_3 = 3;
+	map<uint32, Unresolved48_HNANEFAFGCL> field_4 = 4;
+	Unresolved48_IBPAMCAIGKB field_5 = 5;
+	uint32 field_6 = 6;
+	repeated uint32 field_9 = 9;
+	bool field_10 = 10;
+}

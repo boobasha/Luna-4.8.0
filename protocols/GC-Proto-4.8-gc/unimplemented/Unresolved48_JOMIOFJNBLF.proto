@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_NDEOJAILMHD.proto";
+import "Unresolved48_PEGEMJDKCCM.proto";
+message Unresolved48_JOMIOFJNBLF {
+	Unresolved48_NDEOJAILMHD field_7 = 7;
+	Unresolved48_PEGEMJDKCCM field_8 = 8;
+	uint32 field_14 = 14;
+}

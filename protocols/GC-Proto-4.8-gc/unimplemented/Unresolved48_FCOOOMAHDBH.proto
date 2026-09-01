@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_FCOOOMAHDBH {
+	uint32 field_1 = 1;
+	repeated uint32 field_2 = 2;
+	uint32 entity_id = 7;
+	map<uint32, uint32> field_8 = 8;
+	map<uint32, uint32> field_9 = 9;
+	uint64 avatar_guid = 12;
+	uint32 field_13 = 13;
+	repeated uint32 field_14 = 14;
+}

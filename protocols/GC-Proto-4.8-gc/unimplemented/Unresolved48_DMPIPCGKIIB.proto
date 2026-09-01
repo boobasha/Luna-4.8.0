@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_DMPIPCGKIIB {
+	uint32 field_11 = 11;
+	uint32 field_13 = 13;
+	enum LEIDNMFDJEK {
+		LEIDNMFDJEK_STRANGE = 0;
+		LEIDNMFDJEK_FAMILIAR = 1;
+		LEIDNMFDJEK_HONEY = 2;
+	}
+}

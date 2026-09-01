@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_NKAOOIPGAOJ {
+	uint32 field_1 = 1;
+	uint32 field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	repeated uint32 field_5 = 5;
+	Unresolved48_LIIBENDPBIH field_6 = 6;
+	uint32 field_7 = 7;
+	uint32 field_8 = 8;
+	uint32 field_9 = 9;
+	repeated Unresolved48_LIIBENDPBIH field_10 = 10;
+	uint32 field_11 = 11;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+	uint32 field_14 = 14;
+	uint32 field_15 = 15;
+	uint32 field_24 = 24;
+	uint32 field_595 = 595;
+	uint32 field_959 = 959;
+	uint32 field_1151 = 1151;
+	bool field_1746 = 1746;
+	uint32 field_1824 = 1824;
+}

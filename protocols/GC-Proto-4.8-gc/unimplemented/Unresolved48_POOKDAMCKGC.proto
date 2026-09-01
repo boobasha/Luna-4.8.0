@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+enum Unresolved48_POOKDAMCKGC {
+	UNRESOLVED48__P_O_O_K_D_A_M_C_K_G_C_VALUE_0_1 = 0;
+	UNRESOLVED48__P_O_O_K_D_A_M_C_K_G_C_VALUE_1_2 = 1;
+	UNRESOLVED48__P_O_O_K_D_A_M_C_K_G_C_VALUE_2_3 = 2;
+}

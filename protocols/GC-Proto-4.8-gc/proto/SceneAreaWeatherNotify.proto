@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message SceneAreaWeatherNotify {
+	uint32 field_1 = 1;
+	map<uint32, string> field_3 = 3;
+	float field_7 = 7;
+	uint32 field_12 = 12;
+	uint32 field_14 = 14;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FANJIEGCAFH.proto";
+import "Unresolved48_OMHDHNAFPPE.proto";
+message Unresolved48_OMMDKNNEGFH {
+	repeated Unresolved48_FANJIEGCAFH field_1 = 1;
+	int32 retcode = 4;
+	repeated int32 field_6 = 6;
+	map<uint64, Unresolved48_OMHDHNAFPPE> field_15 = 15;
+}

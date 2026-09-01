@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IGPDNBIELPF.proto";
+message Unresolved48_JKGBGECCEDB {
+	repeated uint32 field_2 = 2;
+	repeated Unresolved48_IGPDNBIELPF field_6 = 6;
+	repeated uint32 field_8 = 8;
+	repeated uint32 field_9 = 9;
+	int32 retcode = 15;
+}

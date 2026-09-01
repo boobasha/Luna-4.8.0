@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EBLOMCHELIC.proto";
+import "Unresolved48_IAHFMAJMGFH.proto";
+import "Unresolved48_MNOLMJANKMC.proto";
+import "Unresolved48_PNPPFDKPJEB.proto";
+message Unresolved48_GIDODONCIAN {
+	Unresolved48_EBLOMCHELIC field_1 = 1;
+	bool field_5 = 5;
+	Unresolved48_IAHFMAJMGFH field_6 = 6;
+	Unresolved48_PNPPFDKPJEB field_9 = 9;
+	Unresolved48_MNOLMJANKMC field_13 = 13;
+}

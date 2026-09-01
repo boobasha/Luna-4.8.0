@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HKJGCAOEAFD.proto";
+message GetPlayerTokenRsp {
+	string field_1 = 1;
+	string field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	bool field_5 = 5;
+	uint32 field_6 = 6;
+	bytes field_7 = 7;
+	string field_8 = 8;
+	bool field_9 = 9;
+	uint32 uid = 10;
+	uint32 field_11 = 11;
+	string field_12 = 12;
+	uint64 field_13 = 13;
+	int32 retcode = 14;
+	bytes field_15 = 15;
+	string sign = 277;
+	uint32 field_326 = 326;
+	Unresolved48_HKJGCAOEAFD field_386 = 386;
+	bool field_427 = 427;
+	uint32 field_547 = 547;
+	string field_661 = 661;
+	uint32 field_817 = 817;
+	uint32 field_835 = 835;
+	string field_849 = 849;
+	uint32 field_884 = 884;
+	string field_994 = 994;
+	string server_rand_key = 1019;
+	string field_1061 = 1061;
+	string field_1135 = 1135;
+	string field_1180 = 1180;
+	uint32 field_1236 = 1236;
+	uint32 field_1250 = 1250;
+	repeated uint32 field_1414 = 1414;
+	uint32 field_1551 = 1551;
+	string field_1572 = 1572;
+	bool field_1694 = 1694;
+	string field_1983 = 1983;
+	bool field_2033 = 2033;
+}

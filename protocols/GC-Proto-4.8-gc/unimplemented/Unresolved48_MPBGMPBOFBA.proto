@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_GLGMGFMENPC.proto";
+message Unresolved48_MPBGMPBOFBA {
+	oneof choice_1 {
+		Unresolved48_GLGMGFMENPC bonus_info = 3;
+	}
+	uint32 field_5 = 5;
+	bool field_8 = 8;
+	uint32 field_10 = 10;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+}

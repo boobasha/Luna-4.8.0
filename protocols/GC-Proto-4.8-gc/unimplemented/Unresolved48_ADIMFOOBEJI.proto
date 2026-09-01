@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_ADIMFOOBEJI {
+	bool field_1 = 1;
+	bool field_4 = 4;
+	uint32 field_6 = 6;
+	uint32 field_7 = 7;
+}

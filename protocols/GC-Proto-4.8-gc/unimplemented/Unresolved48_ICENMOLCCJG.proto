@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MFHDNPGFNMP.proto";
+message Unresolved48_ICENMOLCCJG {
+	bool field_3 = 3;
+	repeated Unresolved48_MFHDNPGFNMP field_10 = 10;
+}

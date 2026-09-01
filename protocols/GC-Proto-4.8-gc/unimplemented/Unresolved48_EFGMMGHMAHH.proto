@@ -1,0 +1,54 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AEAGJGMOMHJ.proto";
+import "Unresolved48_AFDFHELJJGF.proto";
+import "Unresolved48_BGEBKCAMLDE.proto";
+import "Unresolved48_DLJLLGBOMCO.proto";
+import "Unresolved48_DPKDNCMFLGG.proto";
+import "Unresolved48_EFBGJANJBGK.proto";
+import "Unresolved48_FJPBJEDOIDK.proto";
+import "Unresolved48_GDGKOKKEBLP.proto";
+import "Unresolved48_JFICLMNFCFD.proto";
+import "Unresolved48_JMBDGBKCLDC.proto";
+import "Unresolved48_JMCJECONFHG.proto";
+import "Unresolved48_KANBHENBAKN.proto";
+import "Unresolved48_LBABPJAMMEG.proto";
+import "Unresolved48_LCCMJBECNNP.proto";
+import "Unresolved48_MDELAHONOMN.proto";
+import "Unresolved48_MDHKCBODIEA.proto";
+import "Unresolved48_NPGACJKBIGI.proto";
+import "Unresolved48_OBBNHAHNGAD.proto";
+message Unresolved48_EFGMMGHMAHH {
+	oneof choice_1 {
+		Unresolved48_OBBNHAHNGAD bird_ball_info = 307;
+		Unresolved48_EFBGJANJBGK hide_and_seek_v4_info = 358;
+		Unresolved48_NPGACJKBIGI mechanicus_info = 581;
+		Unresolved48_JMCJECONFHG irodori_chess_info = 629;
+		Unresolved48_LBABPJAMMEG monster_vs_monster_info = 703;
+		Unresolved48_AFDFHELJJGF chess_info = 731;
+		Unresolved48_MDHKCBODIEA target_shooting_info = 940;
+		Unresolved48_JFICLMNFCFD hide_and_seek_info = 1061;
+		Unresolved48_DPKDNCMFLGG fleur_fair_v2_pacman_info = 1121;
+		Unresolved48_AEAGJGMOMHJ lan_v4_party_lion_info = 1277;
+		Unresolved48_FJPBJEDOIDK char_amusement_info = 1439;
+		Unresolved48_LCCMJBECNNP fleur_fair_info = 1506;
+		Unresolved48_KANBHENBAKN ball_game_info = 1523;
+		Unresolved48_MDELAHONOMN brick_breaker_info = 1668;
+		Unresolved48_DLJLLGBOMCO watergun_info = 1795;
+		Unresolved48_JMBDGBKCLDC pitch_pot_info = 1809;
+		Unresolved48_GDGKOKKEBLP coin_collect_info = 1868;
+		Unresolved48_BGEBKCAMLDE lan_v3_boat_info = 1933;
+	}
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_9 = 9;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+}

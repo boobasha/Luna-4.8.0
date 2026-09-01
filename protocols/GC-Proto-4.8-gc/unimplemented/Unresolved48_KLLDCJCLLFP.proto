@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_KLLDCJCLLFP {
+	oneof choice_1 {
+		uint32 red_point = 449;
+		bool is_show_brief_card_event_case = 695;
+		uint32 bgm_id = 1103;
+	}
+}

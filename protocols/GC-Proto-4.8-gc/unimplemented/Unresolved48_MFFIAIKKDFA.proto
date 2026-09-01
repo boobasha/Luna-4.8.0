@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_APBHKKMLGIN.proto";
+import "Unresolved48_DGINIAOMHFB.proto";
+import "Unresolved48_EHIENGBKMOH.proto";
+import "Unresolved48_EPIOKKKFLLA.proto";
+import "Unresolved48_KOAANEGDMNA.proto";
+message Unresolved48_MFFIAIKKDFA {
+	uint32 uid = 1;
+	uint32 field_2 = 2;
+	uint64 field_3 = 3;
+	uint32 peer_id = 4;
+	repeated uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	repeated uint32 field_7 = 7;
+	Unresolved48_KOAANEGDMNA field_8 = 8;
+	repeated Unresolved48_DGINIAOMHFB field_9 = 9;
+	uint32 field_11 = 11;
+	repeated uint32 field_12 = 12;
+	map<uint32, uint32> field_13 = 13;
+	map<uint32, uint32> field_14 = 14;
+	repeated Unresolved48_EHIENGBKMOH field_15 = 15;
+	repeated uint32 field_16 = 16;
+	uint32 field_17 = 17;
+	uint32 field_18 = 18;
+	uint32 field_19 = 19;
+	Unresolved48_APBHKKMLGIN field_20 = 20;
+	Unresolved48_EPIOKKKFLLA field_21 = 21;
+	uint32 field_22 = 22;
+	uint32 field_23 = 23;
+}

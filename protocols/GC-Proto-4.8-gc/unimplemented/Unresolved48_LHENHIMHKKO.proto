@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_HPBDBFGACJC.proto";
+message Unresolved48_LHENHIMHKKO {
+	uint32 field_1 = 1;
+	bool field_2 = 2;
+	bool field_3 = 3;
+	uint32 field_4 = 4;
+	EANHMMOCIMH field_6 = 6;
+	uint32 field_10 = 10;
+	bool field_11 = 11;
+	uint32 field_13 = 13;
+	uint32 field_14 = 14;
+	repeated Unresolved48_HPBDBFGACJC field_15 = 15;
+	enum EANHMMOCIMH {
+		EANHMMOCIMH_TIME_OUT = 0;
+		EANHMMOCIMH_SETTLE_PLAY_END = 1;
+		EANHMMOCIMH_SETTLE_PLAYER_QUIT = 2;
+		EANHMMOCIMH_SETTLE_LIFE_COUNT = 3;
+	}
+}

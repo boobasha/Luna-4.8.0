@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DLEKOOMNOIM.proto";
+message Unresolved48_OPLEMLJCDIA {
+	repeated Unresolved48_DLEKOOMNOIM field_4 = 4;
+	repeated uint32 field_5 = 5;
+	uint32 field_7 = 7;
+	repeated uint32 field_10 = 10;
+	uint32 field_14 = 14;
+}

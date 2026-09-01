@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_LAMMFENODFG {
+	uint32 field_1 = 1;
+	uint32 field_4 = 4;
+	IKALDGOJLDP field_8 = 8;
+	uint32 field_9 = 9;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+	enum IKALDGOJLDP {
+		IKALDGOJLDP_MISSION_INVALID = 0;
+		IKALDGOJLDP_MISSION_UNFINISHED = 1;
+		IKALDGOJLDP_MISSION_FINISHED = 2;
+		IKALDGOJLDP_MISSION_POINT_TAKEN = 3;
+	}
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MIBCNIHAPJL.proto";
+import "Unresolved48_NGPOGIEIDHG.proto";
+import "Unresolved48_NHMKILPCKDK.proto";
+message Unresolved48_DOGGCFOMAKN {
+	oneof choice_1 {
+		Unresolved48_MIBCNIHAPJL material = 5;
+		Unresolved48_NGPOGIEIDHG equip = 6;
+		Unresolved48_NHMKILPCKDK furniture = 7;
+	}
+	uint32 field_1 = 1;
+	uint64 field_2 = 2;
+}

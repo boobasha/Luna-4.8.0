@@ -1,0 +1,34 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_CGEBJPFFNIE {
+	bool field_1 = 1;
+	float field_2 = 2;
+	bool field_3 = 3;
+	float field_4 = 4;
+	float field_5 = 5;
+	bool field_6 = 6;
+	bool field_7 = 7;
+	Unresolved48_BNLPFBMPCMG field_8 = 8;
+	repeated string field_9 = 9;
+	Unresolved48_BNLPFBMPCMG field_10 = 10;
+	bool field_11 = 11;
+	float field_12 = 12;
+	bool field_13 = 13;
+	bool field_14 = 14;
+	NMJHEHNFPON field_15 = 15;
+	float field_180 = 180;
+	uint32 field_348 = 348;
+	bool field_485 = 485;
+	uint32 entity_id = 686;
+	uint32 field_1217 = 1217;
+	enum NMJHEHNFPON {
+		NMJHEHNFPON_KEEP_ROT_X = 0;
+		NMJHEHNFPON_KEEP_ROT_XY = 1;
+	}
+}

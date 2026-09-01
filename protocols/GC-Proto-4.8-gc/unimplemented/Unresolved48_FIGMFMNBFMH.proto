@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_AKMKIDHJFKJ.proto";
+import "Unresolved48_BMNAJBLNMCJ.proto";
+import "Unresolved48_HHGGKNDPLDC.proto";
+import "Unresolved48_NJNHHHCJJFI.proto";
+import "Unresolved48_OPOKJFFAAMH.proto";
+import "Unresolved48_PMFOOFDOFGG.proto";
+message Unresolved48_FIGMFMNBFMH {
+	oneof choice_1 {
+		Unresolved48_NJNHHHCJJFI active_monster_group = 3;
+		Unresolved48_HHGGKNDPLDC deactive_gadget = 4;
+		Unresolved48_BMNAJBLNMCJ active_gadget = 5;
+		Unresolved48_PMFOOFDOFGG change_gadget_state = 10;
+		Unresolved48_OPOKJFFAAMH active_monster_wave = 11;
+		Unresolved48_AKMKIDHJFKJ deactive_monster_wave_current_group = 587;
+	}
+	uint32 field_13 = 13;
+}

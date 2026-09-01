@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message SceneTransToPointRsp {
+	uint32 scene_id = 12;
+	int32 retcode = 13;
+	uint32 field_14 = 14;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_JEBAPOGABPK {
+	EGDPNLJGJGF field_5 = 5;
+	uint32 field_9 = 9;
+	enum EGDPNLJGJGF {
+		EGDPNLJGJGF_NONE = 0;
+		EGDPNLJGJGF_ENTER = 1;
+		EGDPNLJGJGF_LEAVE = 2;
+	}
+}

@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_FHLMNDLLCNP {
+	oneof choice_1 {
+		CNJLMJCOLFF add_wind_bullet_notify = 8;
+		KMEBDKKINBL refresh_notify = 13;
+		FJHDJHEJGNM area_notify = 14;
+	}
+	// CmdId: - | MergeFrom: 0xE3A6FC0 | WriteTo: 0xE3A6E50
+	message KMEBDKKINBL {
+		uint32 JLPCOHLMJMI = 3;
+	}
+	// CmdId: - | MergeFrom: 0xD3648B0 | WriteTo: 0xD364530
+	message CNJLMJCOLFF {
+		uint32 field_9 = 9;
+		uint32 field_13 = 13;
+		Unresolved48_BNLPFBMPCMG field_15 = 15;
+	}
+	// CmdId: - | MergeFrom: 0xE3A6AB0 | WriteTo: 0xE3A6700
+	message FJHDJHEJGNM {
+		uint32 field_1 = 1;
+		bytes field_3 = 3;
+		uint32 field_4 = 4;
+	}
+}

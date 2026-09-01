@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KFDMOFBFLCO.proto";
+message Unresolved48_CBBJBINAIAN {
+	uint32 field_4 = 4;
+	uint32 field_9 = 9;
+	bool field_12 = 12;
+	Unresolved48_KFDMOFBFLCO field_13 = 13;
+}

@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DLMLDDIKIJH.proto";
+import "Unresolved48_MMEGFDDCEJL.proto";
+message Unresolved48_DEAPCBPGLAD {
+	uint32 field_4 = 4;
+	repeated Unresolved48_DLMLDDIKIJH field_6 = 6;
+	Unresolved48_MMEGFDDCEJL field_8 = 8;
+	int32 retcode = 10;
+	uint32 city_id = 14;
+	uint32 field_15 = 15;
+}

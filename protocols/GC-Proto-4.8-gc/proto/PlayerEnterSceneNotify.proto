@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+import "Unresolved48_DLBFMIIAPGG.proto";
+import "Unresolved48_JOBMLMILFKF.proto";
+import "Unresolved48_KDOAJPKADPB.proto";
+import "Unresolved48_KPNBBGCBNND.proto";
+message PlayerEnterSceneNotify {
+	uint32 target_uid = 1;
+	uint64 scene_begin_time = 3;
+	uint32 scene_id = 4;
+	uint32 dungeon_id = 5;
+	repeated uint32 scene_tag_id_list = 6;
+	uint32 field_8 = 8;
+	Unresolved48_KPNBBGCBNND field_9 = 9;
+	Unresolved48_BNLPFBMPCMG prev_pos = 10;
+	uint32 enter_scene_token = 11;
+	uint32 world_level = 12;
+	bool field_13 = 13;
+	Unresolved48_BNLPFBMPCMG pos = 15;
+	Unresolved48_BNLPFBMPCMG field_266 = 266;
+	uint32 field_411 = 411;
+	uint32 field_570 = 570;
+	bool field_932 = 932;
+	uint32 field_1113 = 1113;
+	uint32 field_1247 = 1247;
+	Unresolved48_JOBMLMILFKF field_1421 = 1421;
+	Unresolved48_KDOAJPKADPB field_1427 = 1427;
+	uint32 field_1643 = 1643;
+	string scene_transaction = 1859;
+	Unresolved48_DLBFMIIAPGG map_layer_info = 1926;
+	uint32 field_2021 = 2021;
+}

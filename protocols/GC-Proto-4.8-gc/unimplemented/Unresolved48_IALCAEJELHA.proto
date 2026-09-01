@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_EHIENGBKMOH.proto";
+import "Unresolved48_HFOCLFJBELD.proto";
+message Unresolved48_IALCAEJELHA {
+	uint32 avatar_entity_id = 2;
+	uint64 avatar_guid = 7;
+	uint32 weapon_entity_id = 8;
+	uint64 weapon_guid = 9;
+	Unresolved48_HFOCLFJBELD field_10 = 10;
+	repeated Unresolved48_EHIENGBKMOH field_11 = 11;
+	repeated uint32 field_14 = 14;
+	Unresolved48_HFOCLFJBELD field_15 = 15;
+}

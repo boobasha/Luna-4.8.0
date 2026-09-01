@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DDJGFFBIJFG.proto";
+import "Unresolved48_FFDFEHMEHLL.proto";
+import "Unresolved48_KFJDAGAPNBH.proto";
+import "Unresolved48_PBIJDOHGKCE.proto";
+message Unresolved48_CLIGLBDLFMG {
+	oneof choice_1 {
+		Unresolved48_DDJGFFBIJFG timer = 548;
+		Unresolved48_KFJDAGAPNBH countdown = 1058;
+		Unresolved48_FFDFEHMEHLL normal = 1411;
+	}
+	string field_1 = 1;
+	uint32 field_4 = 4;
+	Unresolved48_PBIJDOHGKCE field_6 = 6;
+	repeated uint32 field_8 = 8;
+	uint32 field_9 = 9;
+}

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DPIIFNKDJEP.proto";
+message Unresolved48_NFPJPOKJPBO {
+	Unresolved48_DPIIFNKDJEP field_7 = 7;
+	uint32 entity_id = 9;
+	uint32 field_12 = 12;
+	int32 retcode = 13;
+	uint32 field_14 = 14;
+}

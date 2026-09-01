@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_ILMPDGINHLJ {
+	uint32 field_5 = 5;
+	uint32 city_id = 8;
+}

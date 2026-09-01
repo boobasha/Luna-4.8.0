@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_OMHDHNAFPPE.proto";
+message Unresolved48_PAAMDFBBDIF {
+	int32 retcode = 12;
+	map<uint64, Unresolved48_OMHDHNAFPPE> field_15 = 15;
+}

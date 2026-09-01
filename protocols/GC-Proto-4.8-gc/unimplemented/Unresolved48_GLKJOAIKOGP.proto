@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIKPDCICBNG.proto";
+message Unresolved48_GLKJOAIKOGP {
+	map<uint32, Unresolved48_LIKPDCICBNG> field_2 = 2;
+	bool field_7 = 7;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_KFDMOFBFLCO.proto";
+message Unresolved48_EOEDODKCCEO {
+	uint32 field_3 = 3;
+	uint32 field_8 = 8;
+	Unresolved48_KFDMOFBFLCO field_9 = 9;
+	uint32 field_13 = 13;
+}

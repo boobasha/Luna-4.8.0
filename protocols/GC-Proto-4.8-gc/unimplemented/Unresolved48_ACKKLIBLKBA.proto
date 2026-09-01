@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_DJDACAPKFHP.proto";
+import "Unresolved48_LIENBBANIFP.proto";
+message Unresolved48_ACKKLIBLKBA {
+	uint32 field_5 = 5;
+	repeated Unresolved48_DJDACAPKFHP field_7 = 7;
+	uint32 field_8 = 8;
+	bool field_9 = 9;
+	repeated Unresolved48_LIENBBANIFP field_10 = 10;
+	uint32 field_11 = 11;
+	uint32 field_12 = 12;
+	uint32 field_13 = 13;
+}

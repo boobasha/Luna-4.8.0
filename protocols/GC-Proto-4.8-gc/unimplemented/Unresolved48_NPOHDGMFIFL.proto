@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JLMBJOHNBOL.proto";
+message Unresolved48_NPOHDGMFIFL {
+	Unresolved48_JLMBJOHNBOL field_3 = 3;
+	uint32 field_5 = 5;
+	uint32 field_9 = 9;
+}

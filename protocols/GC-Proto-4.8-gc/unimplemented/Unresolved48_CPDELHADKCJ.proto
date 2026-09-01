@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_MCLEMFEMKIC.proto";
+message Unresolved48_CPDELHADKCJ {
+	Unresolved48_MCLEMFEMKIC field_8 = 8;
+	uint32 field_9 = 9;
+}

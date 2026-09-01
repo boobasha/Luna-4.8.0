@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BFEMBNJICDB.proto";
+import "Unresolved48_BLABKEKPNGN.proto";
+import "Unresolved48_CMDFCHNNCJM.proto";
+import "Unresolved48_FHDLNNDALPI.proto";
+import "Unresolved48_MDNKMLEHFFE.proto";
+message Unresolved48_OMHKIJGOPFI {
+	oneof choice_1 {
+		Unresolved48_CMDFCHNNCJM great_festival_v2_sheet_restore_info = 1170;
+		Unresolved48_BLABKEKPNGN fairy_tales_flyppy_hat_info = 1186;
+		Unresolved48_BFEMBNJICDB bird_ball_info = 1542;
+		Unresolved48_FHDLNNDALPI filmfest_shooting_info = 1750;
+	}
+	bool field_3 = 3;
+	uint32 field_6 = 6;
+	Unresolved48_MDNKMLEHFFE field_8 = 8;
+	uint32 field_10 = 10;
+	int32 retcode = 11;
+}

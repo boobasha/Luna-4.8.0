@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_PFOIGHHECJE.proto";
+message Unresolved48_JLMDFBDDHNP {
+	repeated Unresolved48_PFOIGHHECJE field_3 = 3;
+	bool field_4 = 4;
+}

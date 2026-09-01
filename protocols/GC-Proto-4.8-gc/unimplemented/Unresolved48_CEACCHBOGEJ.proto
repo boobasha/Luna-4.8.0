@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+message Unresolved48_CEACCHBOGEJ {
+	uint64 field_2 = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	bool field_5 = 5;
+	uint32 field_7 = 7;
+	repeated uint32 field_8 = 8;
+	uint32 field_11 = 11;
+	uint32 field_14 = 14;
+	uint32 field_15 = 15;
+	uint32 field_16 = 16;
+	repeated uint32 field_794 = 794;
+	bool field_862 = 862;
+	bool field_1122 = 1122;
+	float field_1376 = 1376;
+	uint32 field_1719 = 1719;
+	uint32 field_1912 = 1912;
+}

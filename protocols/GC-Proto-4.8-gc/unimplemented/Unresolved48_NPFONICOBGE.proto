@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FDHIKANDIOB.proto";
+import "Unresolved48_IEGABGILLFG.proto";
+import "Unresolved48_MCDEEDLGBCA.proto";
+message Unresolved48_NPFONICOBGE {
+	Unresolved48_IEGABGILLFG field_2 = 2;
+	uint32 field_5 = 5;
+	bool field_7 = 7;
+	Unresolved48_FDHIKANDIOB field_9 = 9;
+	uint64 field_12 = 12;
+	Unresolved48_MCDEEDLGBCA field_13 = 13;
+}

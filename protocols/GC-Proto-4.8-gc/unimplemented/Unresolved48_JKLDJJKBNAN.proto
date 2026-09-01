@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_OJGBLFKDONG.proto";
+message Unresolved48_JKLDJJKBNAN {
+	map<uint32, Unresolved48_OJGBLFKDONG> field_6 = 6;
+}

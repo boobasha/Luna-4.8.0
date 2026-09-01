@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_IEGABGILLFG.proto";
+message Unresolved48_FNHEEHEEAFC {
+	uint64 field_1 = 1;
+	Unresolved48_IEGABGILLFG field_7 = 7;
+	bool field_13 = 13;
+}

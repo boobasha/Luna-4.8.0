@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FFBGGFIKCIA.proto";
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_COBMCNODLCI {
+	EPPBDHDDEPN field_3 = 3;
+	repeated Unresolved48_LIIBENDPBIH field_4 = 4;
+	Unresolved48_FFBGGFIKCIA field_6 = 6;
+	int32 retcode = 8;
+	bool field_10 = 10;
+	repeated Unresolved48_LIIBENDPBIH field_11 = 11;
+	repeated Unresolved48_LIIBENDPBIH field_13 = 13;
+	enum EPPBDHDDEPN {
+		EPPBDHDDEPN_FISH_NO_REWARD_NONE = 0;
+		EPPBDHDDEPN_FISH_NO_REWARD_ACTIVITY_LIMIT = 1;
+		EPPBDHDDEPN_FISH_NO_REWARD_BAG_LIMIT = 2;
+		EPPBDHDDEPN_FISH_NO_REWARD_POOL_LIMIT = 3;
+	}
+}

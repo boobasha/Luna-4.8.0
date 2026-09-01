@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_LIIBENDPBIH.proto";
+message Unresolved48_IANIKIJOCAK {
+	oneof choice_1 {
+		DCHIDKOONKI resin_card = 101;
+	}
+	string MOCJIKCFCJJ = 1;
+	string KGKAHDINPLP = 2;
+	uint32 field_3 = 3;
+	uint32 field_4 = 4;
+	uint32 field_5 = 5;
+	uint32 field_6 = 6;
+	uint32 field_7 = 7;
+	// CmdId: - | MergeFrom: 0x93BB810 | WriteTo: 0x93BB6A0
+	message DCHIDKOONKI {
+		repeated Unresolved48_LIIBENDPBIH field_1 = 1;
+		repeated Unresolved48_LIIBENDPBIH field_2 = 2;
+	}
+}

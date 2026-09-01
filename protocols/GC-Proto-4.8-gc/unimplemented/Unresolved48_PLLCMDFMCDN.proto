@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BIEOOGLOMGB.proto";
+message Unresolved48_PLLCMDFMCDN {
+	uint32 field_2 = 2;
+	uint32 field_5 = 5;
+	Unresolved48_BIEOOGLOMGB field_8 = 8;
+	Unresolved48_BIEOOGLOMGB field_11 = 11;
+}

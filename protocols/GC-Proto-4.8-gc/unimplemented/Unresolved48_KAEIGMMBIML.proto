@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_FGECGAKGKJM.proto";
+import "Unresolved48_MCLLLIELBDA.proto";
+message Unresolved48_KAEIGMMBIML {
+	Unresolved48_MCLLLIELBDA field_2 = 2;
+	repeated Unresolved48_FGECGAKGKJM field_3 = 3;
+	uint64 field_8 = 8;
+	uint32 dungeon_id = 11;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_BNLPFBMPCMG.proto";
+message Unresolved48_FOPMALKJHFB {
+	Unresolved48_BNLPFBMPCMG field_5 = 5;
+	uint32 entity_id = 9;
+	FOCDHBHLEJB field_12 = 12;
+	Unresolved48_BNLPFBMPCMG pos = 14;
+	uint32 field_15 = 15;
+	enum FOCDHBHLEJB {
+		FOCDHBHLEJB_NONE = 0;
+		FOCDHBHLEJB_EFFECT = 1;
+	}
+}

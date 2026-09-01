@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_CLIGLBDLFMG.proto";
+message Unresolved48_KLGMLEEMDCB {
+	Unresolved48_CLIGLBDLFMG field_3 = 3;
+	uint32 field_9 = 9;
+}

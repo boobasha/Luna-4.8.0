@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package emu.grasscutter.net.proto48;
+
+option java_package = "emu.grasscutter.net.proto48";
+option java_multiple_files = true;
+
+import "Unresolved48_JHKJALDOOCJ.proto";
+message Unresolved48_FEOPHLDOGHF {
+	repeated BEHOIGPJKDP field_13 = 13;
+	// CmdId: - | MergeFrom: 0x84D4250 | WriteTo: 0x84D3FF0
+	message BEHOIGPJKDP {
+		repeated Unresolved48_JHKJALDOOCJ field_1 = 1;
+		string field_9 = 9;
+		repeated uint32 field_15 = 15;
+	}
+}
