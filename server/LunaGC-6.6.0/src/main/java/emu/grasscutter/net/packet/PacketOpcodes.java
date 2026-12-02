@@ -204,9 +204,9 @@ public final class PacketOpcodes {
     public static final int EvtDestroyGadgetNotify = 9071;
     public static final int ObstacleModifyNotify = 2389;
     public static final int GetMapAreaReq = 6396;
-    public static final int GetMapAreaRsp = 28637;
+    public static final int GetMapAreaRsp = 21542; // native 4.8 (6.6 = 28637)
     public static final int EntityRefreshNotify = 1;
-    public static final int MapAreaChangeNotify = 4729;
+    public static final int MapAreaChangeNotify = 24143; // native 4.8 (6.6 = 4729)
     public static final int EnterWorldAreaReq = 29521;
     public static final int EnterWorldAreaRsp = 24791;
     public static final int AbilityChangeNotify = 20280;

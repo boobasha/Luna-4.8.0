@@ -20,6 +20,8 @@ public final class PointData {
     @Getter private boolean forbidSimpleUnlock;
     @Getter private boolean unlocked;
     @Getter private boolean groupLimit;
+    /** 资源 isModelHidden：默认隐藏的传送点（如希穆兰卡第二、三块），需要客户端收到 unhide 列表才显示。 */
+    @Getter private boolean isModelHidden;
 
 	@SerializedName(
 			value = "dungeonIds",
