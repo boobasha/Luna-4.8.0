@@ -1,31 +1,18 @@
 package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.AvatarChangeCostumeRspOuterClass.AvatarChangeCostumeRsp;
-import emu.grasscutter.net.proto.RetcodeOuterClass;
+import emu.grasscutter.utils.Native48Wire;
 
 public class PacketAvatarChangeCostumeRsp extends BasePacket {
 
     public PacketAvatarChangeCostumeRsp(long avatarGuid, int costumeId) {
-        super(PacketOpcodes.AvatarChangeCostumeRsp);
-
-        AvatarChangeCostumeRsp proto =
-                AvatarChangeCostumeRsp.newBuilder()
-                        .setAvatarGuid(avatarGuid)
-                        .setCostumeId(costumeId)
-                        .build();
-
-        this.setData(proto);
+        this(0, avatarGuid, costumeId, 0);
     }
 
-    public PacketAvatarChangeCostumeRsp() {
-        super(PacketOpcodes.AvatarChangeCostumeRsp);
-
-        AvatarChangeCostumeRsp proto =
-                AvatarChangeCostumeRsp.newBuilder()
-                        .setRetcode(RetcodeOuterClass.Retcode.RET_SVR_ERROR_VALUE)
-                        .build();
-
-        this.setData(proto);
+    /** clientSequence 为对应请求包头的 client_sequence_id，客户端据此结束等待。 */
+    public PacketAvatarChangeCostumeRsp(
+            int clientSequence, long avatarGuid, int costumeId, int retcode) {
+        super(PacketOpcodes.AvatarChangeCostumeRsp, clientSequence);
+        this.setData(Native48Wire.avatarChangeCostumeRsp(avatarGuid, costumeId, retcode));
     }
 }
