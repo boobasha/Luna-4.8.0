@@ -184,10 +184,10 @@ public final class PacketOpcodes {
     public static final int SetNameCardRsp = 26152;
     public static final int UpdatePlayerShowNameCardListReq = 50;
     public static final int UpdatePlayerShowNameCardListRsp = 1588;
-    public static final int AvatarChangeCostumeNotify = 222;
+    public static final int AvatarChangeCostumeNotify = 20884; // 4.8 实测（客户端随后发 8989 模型校验）；3396 是冲刺特效通知
     public static final int AvatarGainCostumeNotify = 1505;
-    public static final int AvatarChangeCostumeReq = 23735;
-    public static final int AvatarChangeCostumeRsp = 7276;
+    public static final int AvatarChangeCostumeReq = 9704; // 4.8 实测：costume_id=8, avatar_guid=15
+    public static final int AvatarChangeCostumeRsp = 28710; // 4.8：avatar_guid=1, costume_id=4, retcode=5
     public static final int AvatarFlycloakChangeNotify = 7359;
     public static final int AvatarGainFlycloakNotify = 4708;
     public static final int AvatarWearFlycloakReq = 2845;
@@ -204,9 +204,9 @@ public final class PacketOpcodes {
     public static final int EvtDestroyGadgetNotify = 9071;
     public static final int ObstacleModifyNotify = 2389;
     public static final int GetMapAreaReq = 6396;
-    public static final int GetMapAreaRsp = 28637;
+    public static final int GetMapAreaRsp = 21542; // native 4.8 (6.6 = 28637)
     public static final int EntityRefreshNotify = 1;
-    public static final int MapAreaChangeNotify = 4729;
+    public static final int MapAreaChangeNotify = 24143; // native 4.8 (6.6 = 4729)
     public static final int EnterWorldAreaReq = 29521;
     public static final int EnterWorldAreaRsp = 24791;
     public static final int AbilityChangeNotify = 20280;

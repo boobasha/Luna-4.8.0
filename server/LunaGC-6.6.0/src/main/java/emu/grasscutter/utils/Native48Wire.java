@@ -553,7 +553,25 @@ public final class Native48Wire {
     /** 原生 4.8 AvatarDataNotify 外层布局。AvatarInfo 载荷在线格式上兼容。 */
     public static byte[] avatarData(
             Iterable<byte[]> avatarInfos, long selectedAvatarGuid, int currentTeamId) {
+        return avatarData(avatarInfos, selectedAvatarGuid, currentTeamId, 0, null);
+    }
+
+    /**
+     * 原生 4.8 AvatarDataNotify，附带已拥有皮肤列表。
+     *
+     * <p>字段 2=临时角色 GUID、8=备用队伍顺序（与 AvatarTeamAllDataNotify 同名字段已确认）；
+     * 已拥有皮肤列表在 5/11/15 之一，由 costumeField 指定，0 表示不发送。
+     */
+    public static byte[] avatarData(
+            Iterable<byte[]> avatarInfos,
+            long selectedAvatarGuid,
+            int currentTeamId,
+            int costumeField,
+            Iterable<Integer> ownedCostumes) {
         var out = new ByteArrayOutputStream();
+        if (costumeField > 0) {
+            packedUInt32(out, costumeField, ownedCostumes);
+        }
         if (avatarInfos != null) {
             for (var info : avatarInfos) {
                 bytes(out, 12, info);
@@ -565,6 +583,22 @@ public final class Native48Wire {
         if (currentTeamId > 0) {
             uint(out, 9, currentTeamId);
         }
+        return out.toByteArray();
+    }
+
+    /** 原生 4.8 AvatarChangeCostumeRsp（28710）：avatar_guid=1，costume_id=4，retcode=5。 */
+    public static byte[] avatarChangeCostumeRsp(long avatarGuid, int costumeId, int retcode) {
+        var out = new ByteArrayOutputStream();
+        if (avatarGuid > 0) uint(out, 1, avatarGuid);
+        if (costumeId > 0) uint(out, 4, costumeId);
+        if (retcode != 0) uint(out, 5, Integer.toUnsignedLong(retcode));
+        return out.toByteArray();
+    }
+
+    /** 原生 4.8 角色换装通知：仅含一个 SceneEntityInfo（3396 为字段 3，20884 为字段 6）。 */
+    public static byte[] avatarChangeCostumeNotify(int entityField, byte[] sceneEntityInfo48) {
+        var out = new ByteArrayOutputStream();
+        bytes(out, entityField, sceneEntityInfo48);
         return out.toByteArray();
     }
 
@@ -753,7 +787,31 @@ public final class Native48Wire {
      */
     public static byte[] getScenePointResponse(
             int sceneId, int belongUid, Iterable<Integer> unlockedPointIds) {
+        return getScenePointResponse(sceneId, belongUid, unlockedPointIds, null, null);
+    }
+
+    /**
+     * 同上，另外把已解锁但资源标记为 isModelHidden 的点写入 unhideFields 中的每个字段。
+     * 4.8 中与 ScenePointUnlockNotify 共享混淆名的字段为 1/11/15（locked/unhide/hide 之一），
+     * 15 已实测为 hide，故 unhide 候选为 1 或 11。
+     */
+    public static byte[] getScenePointResponse(
+            int sceneId,
+            int belongUid,
+            Iterable<Integer> unlockedPointIds,
+            Iterable<Integer> unhidePointIds,
+            int[] unhideFields) {
         var out = new ByteArrayOutputStream();
+        if (unhidePointIds != null && unhideFields != null) {
+            for (int field : unhideFields) {
+                if (field <= 0) continue;
+                for (var pointId : unhidePointIds) {
+                    if (pointId != null && pointId > 0) {
+                        uint(out, field, pointId);
+                    }
+                }
+            }
+        }
         if (belongUid > 0) {
             uint(out, 7, belongUid);
         }
@@ -929,6 +987,41 @@ public final class Native48Wire {
             uint(city, 5, 1);
             uint(city, 6, cityId);
             bytes(out, 12, city.toByteArray());
+        }
+        return out.toByteArray();
+    }
+
+    /**
+     * 原生 4.8 MapAreaInfo：map_area_id=1，is_open=2。
+     * GetMapAreaRsp（21542）：map_area_info_list=1，retcode=12；
+     * MapAreaChangeNotify（24143）：map_area_info_list=4。
+     * 两者元素类型相同（COOMJGDIHCI），字段名混淆值相同。
+     */
+    private static byte[] mapAreaInfo(int mapAreaId, boolean isOpen) {
+        var info = new ByteArrayOutputStream();
+        uint(info, 1, mapAreaId);
+        if (isOpen) {
+            uint(info, 2, 1);
+        }
+        return info.toByteArray();
+    }
+
+    public static byte[] mapAreaChange(Iterable<Integer> openMapAreaIds) {
+        var out = new ByteArrayOutputStream();
+        for (var id : openMapAreaIds) {
+            if (id != null && id > 0) {
+                bytes(out, 4, mapAreaInfo(id, true));
+            }
+        }
+        return out.toByteArray();
+    }
+
+    public static byte[] getMapAreaResponse(Iterable<Integer> openMapAreaIds) {
+        var out = new ByteArrayOutputStream();
+        for (var id : openMapAreaIds) {
+            if (id != null && id > 0) {
+                bytes(out, 1, mapAreaInfo(id, true));
+            }
         }
         return out.toByteArray();
     }
